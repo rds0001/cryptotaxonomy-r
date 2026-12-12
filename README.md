@@ -1,5 +1,7 @@
 # CryptoTaxonomy for R · Cryptographic inventory and post-quantum risk analysis
 
+[![R CI](https://github.com/rds0001/cryptotaxonomy-r/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rds0001/cryptotaxonomy-r/actions/workflows/ci.yml)
+
 **How much of a portfolio depends on the same cryptographic assumption?** CryptoTaxonomy is a native R package for cryptographic taxonomy, explainable scenario analysis, CycloneDX cryptography bills of materials (CBOMs) and crypto-agility planning. Trace mathematical dependencies, quantify overlapping exposures and compare migration options while keeping unknown assets visible.
 
 The package runs offline on R 4.1+ with `jsonlite` and `digest`. It shares a versioned knowledge snapshot and scenario vocabulary with the Python package. All calculations run directly in R.
