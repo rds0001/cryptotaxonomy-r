@@ -1,0 +1,93 @@
+{
+  "sources": {
+    "CT-PROV": {
+      "title": "PROV-DM",
+      "authors": "W3C",
+      "url": "https://www.w3.org/TR/2013/REC-prov-dm-20130430/",
+      "locator": "5.2.1 Derivation",
+      "date": "2013-04-30",
+      "review": "SELECTED_PASSAGES",
+      "retrieved": "2026-12-12",
+      "rights": "Reference only"
+    },
+    "CT-JSON": {
+      "title": "RFC 8259",
+      "authors": "T. Bray",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+      "locator": "4 Objects",
+      "date": "2017-12",
+      "review": "SELECTED_PASSAGES",
+      "retrieved": "2026-12-12",
+      "rights": "Reference only"
+    },
+    "CT-IPD": {
+      "title": "FIPS 203 Initial Public Draft",
+      "authors": "NIST",
+      "url": "https://csrc.nist.gov/pubs/fips/203/ipd",
+      "locator": "Date Published and obsolescence notice",
+      "date": "2023-08-24",
+      "review": "SELECTED_PASSAGES",
+      "retrieved": "2026-12-12",
+      "rights": "Reference only"
+    },
+    "CT-FINAL": {
+      "title": "FIPS 203",
+      "authors": "NIST",
+      "url": "https://csrc.nist.gov/pubs/fips/203/final",
+      "locator": "Date Published, Abstract and Planning Note",
+      "date": "2024-08-13",
+      "review": "SELECTED_PASSAGES",
+      "retrieved": "2026-12-12",
+      "rights": "Reference only"
+    }
+  },
+  "claims": [
+    {
+      "id": "203-ipd",
+      "subject": "FIPS-203",
+      "status": "DRAFT",
+      "known": "2023-08-24",
+      "valid_from": "2023-08-24",
+      "source": "CT-IPD"
+    },
+    {
+      "id": "203-final",
+      "subject": "FIPS-203",
+      "status": "FINAL",
+      "known": "2024-08-13",
+      "valid_from": "2024-08-13",
+      "source": "CT-FINAL",
+      "supersedes": "203-ipd"
+    },
+    {
+      "id": "203-note",
+      "subject": "FIPS-203-errata",
+      "status": "POTENTIAL_UPDATE",
+      "known": "2025-11-17",
+      "valid_from": "2025-11-17",
+      "source": "CT-FINAL"
+    }
+  ],
+  "gaps": [
+    {
+      "scope": "All domains",
+      "missing": "Independent cryptographic review and practical reproduction"
+    },
+    {
+      "scope": "History",
+      "missing": "Only selected FIPS 203 milestones are reconstructed. No continuous standards tracking."
+    },
+    {
+      "scope": "Scheme catalog",
+      "missing": "Selected profiles only. MODEL and historical rows convey no current approval."
+    },
+    {
+      "scope": "Hybrid proofs",
+      "missing": "Combiner proofs, adversaries, binding and shared guards must be supplied and reviewed for each deployment."
+    },
+    {
+      "scope": "Resource models",
+      "missing": "No calibrated physical hardware model or breakthrough probability."
+    }
+  ]
+}

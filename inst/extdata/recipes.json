@@ -1,0 +1,72 @@
+[
+  {
+    "goal": "Known chain and unknown relation",
+    "id": "E01",
+    "name": "Explore inclusion and open questions"
+  },
+  {
+    "goal": "P=BQP vs P=NP vs scoped Shor scenario, with proof paths",
+    "id": "E02",
+    "name": "Classical vs quantum breakthrough"
+  },
+  {
+    "goal": "Toy reduction, invalidated proof but no attack",
+    "id": "E03",
+    "name": "Loss of assurance"
+  },
+  {
+    "goal": "Scoped hypothetical events and no overgeneralization",
+    "id": "E04",
+    "name": "RSA and ECC parameter comparison"
+  },
+  {
+    "goal": "Scoped ML-KEM event, no family-wide inference",
+    "id": "E05",
+    "name": "PQC and lattice risks"
+  },
+  {
+    "goal": "Synthetic resource vectors, intervals and infeasibility",
+    "id": "E06",
+    "name": "Concrete cost and budget"
+  },
+  {
+    "goal": "Combiner assumptions, shared failure and dual signature policy",
+    "id": "E07",
+    "name": "Hybrid resilience"
+  },
+  {
+    "goal": "Minimal event sets and bounded completeness",
+    "id": "E08",
+    "name": "Reverse stress"
+  },
+  {
+    "goal": "TLS confidentiality/authentication, Bitcoin abstract role cases",
+    "id": "E09",
+    "name": "Protocol risk"
+  },
+  {
+    "goal": "Known, unknown, ambiguous and unsupported mappings",
+    "id": "E10",
+    "name": "Enterprise CBOM import"
+  },
+  {
+    "goal": "Synthetic multi-asset portfolio, HNDL and residual exposure",
+    "id": "E11",
+    "name": "Concentration and migration"
+  },
+  {
+    "goal": "Versioned historical scenario and provenance diff",
+    "id": "E12",
+    "name": "Snapshot replay and evidence"
+  },
+  {
+    "goal": "Dependency graph and scoped matrix",
+    "id": "E13",
+    "name": "Diagram and report export"
+  },
+  {
+    "goal": "Offline independent installation and complete minimal workflow",
+    "id": "E14",
+    "name": "Installed library smoke"
+  }
+]

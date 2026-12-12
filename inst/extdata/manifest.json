@@ -1,0 +1,14 @@
+{
+  "files": {
+    "api.json": "3e91be0e18ae06afe4eeadd730cf593aef350570532cd32049c3efe1ae3ed2ec",
+    "catalog.json": "7652d432c09a6d1b50b566a484d9af5dbacd4659a371e9366e6bbaae111572bc",
+    "contracts.json": "d7afe336eae09fcfed76a8ca3cb25b42a8fdc27ae3a155a03c446f00d1b43b36",
+    "history.json": "56508296ce7e261cd3ed9400f6688711168f865e3639a6f8088588e04e584aa3",
+    "profiles.json": "7fed8763faf7f75c6db491686c96491dc6ccb0597fb757ec709c6d5bd37ced62",
+    "recipes.json": "c5eb268c5144fe8799037c9208db0ab5a8ba3562ae417bc0c0b3a27884bf85b7",
+    "risk_sources.json": "f084099ab44642314106adcadea32857488ac563dab5ee3afdc6163050fe39e5",
+    "rules.json": "9d0fd2de2ab58aaa8ab338809cffb005ad465efd3b5fe7aea6a2289f9c4e155a"
+  },
+  "knowledge_as_of": "2026-12-12",
+  "schema_version": "1"
+}

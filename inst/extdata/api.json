@@ -1,0 +1,667 @@
+[
+  {
+    "api": "cryptotaxonomy.complexity.list_classes",
+    "contract": "List decision and search classes with typed definitions",
+    "id": "D01-F01"
+  },
+  {
+    "api": "cryptotaxonomy.complexity.class_relation",
+    "contract": "Query inclusion/equality/separation without guessing unknowns",
+    "id": "D01-F02"
+  },
+  {
+    "api": "cryptotaxonomy.complexity.derive_class_closure",
+    "contract": "Transitive closure of supported inclusions and equalities",
+    "id": "D01-F03"
+  },
+  {
+    "api": "cryptotaxonomy.complexity.classify_runtime",
+    "contract": "Classify symbolic growth with explicit size variable and overlap",
+    "id": "D01-F04"
+  },
+  {
+    "api": "cryptotaxonomy.complexity.compare_runtime",
+    "contract": "Compare asymptotic and finite toy-model runtimes separately",
+    "id": "D01-F05"
+  },
+  {
+    "api": "cryptotaxonomy.complexity.query_complexity_hypothesis",
+    "contract": "Query ETH/SETH and open questions with snapshot status",
+    "id": "D01-F06"
+  },
+  {
+    "api": "cryptotaxonomy.complexity.search_decision_relation",
+    "contract": "Inspect explicitly proved search-to-decision connections",
+    "id": "D01-F07"
+  },
+  {
+    "api": "cryptotaxonomy.complexity.query_sampling_scope",
+    "contract": "Distinguish decision and sampling claims",
+    "id": "D01-F08"
+  },
+  {
+    "api": "cryptotaxonomy.problems.list_problems",
+    "contract": "Filter problem variants by family, model and distribution",
+    "id": "D02-F01"
+  },
+  {
+    "api": "cryptotaxonomy.problems.get_problem_variant",
+    "contract": "Describe parameters, exact/approximate and input distribution",
+    "id": "D02-F02"
+  },
+  {
+    "api": "cryptotaxonomy.problems.list_assumptions",
+    "contract": "List typed hardness assumptions and evidence status",
+    "id": "D02-F03"
+  },
+  {
+    "api": "cryptotaxonomy.problems.get_assumption",
+    "contract": "Return scope and supporting references",
+    "id": "D02-F04"
+  },
+  {
+    "api": "cryptotaxonomy.problems.query_problem_relations",
+    "contract": "Find applicable directed reductions",
+    "id": "D02-F05"
+  },
+  {
+    "api": "cryptotaxonomy.problems.compare_problem_variants",
+    "contract": "Explain scope compatibility or difference",
+    "id": "D02-F06"
+  },
+  {
+    "api": "cryptotaxonomy.problems.assumption_dependencies",
+    "contract": "Find necessary and alternative assumptions without inversion",
+    "id": "D02-F07"
+  },
+  {
+    "api": "cryptotaxonomy.problems.problem_solver_scope",
+    "contract": "Map explicit solver claims to supported problem instances",
+    "id": "D02-F08"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.list_primitives",
+    "contract": "Enumerate primitives by functionality",
+    "id": "D03-F01"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.list_schemes",
+    "contract": "List schemes by mathematical family and security purpose",
+    "id": "D03-F02"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.get_scheme",
+    "contract": "Retrieve versioned scheme metadata",
+    "id": "D03-F03"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.list_parameter_sets",
+    "contract": "List sourced parameter variants and statuses",
+    "id": "D03-F04"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.get_parameter_set",
+    "contract": "Resolve exact parameters and units",
+    "id": "D03-F05"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.resolve_alias",
+    "contract": "Resolve historical names without collapsing distinct versions",
+    "id": "D03-F06"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.list_security_properties",
+    "contract": "List security notions with models and plain-language definitions",
+    "id": "D03-F07"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.scheme_assumptions",
+    "contract": "Retrieve proof and heuristic assumptions per property",
+    "id": "D03-F08"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.compare_security_categories",
+    "contract": "Compare sourced nominal strength categories without false equivalence",
+    "id": "D03-F09"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.standard_status",
+    "contract": "Query standards versus draft, candidate, withdrawn or historical",
+    "id": "D03-F10"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.query_information_theoretic",
+    "contract": "Describe OTP or QKD security and required assumptions",
+    "id": "D03-F11"
+  },
+  {
+    "api": "cryptotaxonomy.schemes.compare_scheme_families",
+    "contract": "Compare families with explicit non-equivalence",
+    "id": "D03-F12"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.list_attack_models",
+    "contract": "Catalog descriptive attacks, no execution",
+    "id": "D04-F01"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.get_attack_model",
+    "contract": "Return execution platform and target scope",
+    "id": "D04-F02"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.list_event_types",
+    "contract": "Classify resource, algorithmic, implementation and operational shocks",
+    "id": "D04-F03"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.classify_discovery",
+    "contract": "Separate human and AI-assisted/generated discovery from execution",
+    "id": "D04-F04"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.classify_execution",
+    "contract": "Classify classical quantum and hybrid execution",
+    "id": "D04-F05"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.attack_targets",
+    "contract": "Retrieve scoped targets and security properties",
+    "id": "D04-F06"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.attack_prerequisites",
+    "contract": "Retrieve required model conditions and resources",
+    "id": "D04-F07"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.attack_maturity",
+    "contract": "Represent proof, demo, cost and practical maturity independently",
+    "id": "D04-F08"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.query_shor_scope",
+    "contract": "Explain problem-specific theoretical and practical implications",
+    "id": "D04-F09"
+  },
+  {
+    "api": "cryptotaxonomy.attacks.query_grover_scope",
+    "contract": "Explain query complexity and scope limitations",
+    "id": "D04-F10"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.load_snapshot",
+    "contract": "Load immutable local versioned knowledge and verify manifest",
+    "id": "D05-F01"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.validate_snapshot",
+    "contract": "Validate schema, references and semantic constraints",
+    "id": "D05-F02"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.list_sources",
+    "contract": "List source metadata and exact locators",
+    "id": "D05-F03"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.get_evidence",
+    "contract": "Retrieve assertion-linked evidence and review status",
+    "id": "D05-F04"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.query_as_of",
+    "contract": "Select historical knowledge snapshot and standard validity",
+    "id": "D05-F05"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.compare_snapshots",
+    "contract": "Compute semantic diff including retracted assertions",
+    "id": "D05-F06"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.trace_provenance",
+    "contract": "Trace facts to evidence and source refs",
+    "id": "D05-F07"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.export_snapshot",
+    "contract": "Write canonical local data snapshot",
+    "id": "D05-F08"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.resolve_claim_conflict",
+    "contract": "Represent conflicting evidence without silent overwrite",
+    "id": "D05-F09"
+  },
+  {
+    "api": "cryptotaxonomy.knowledge.list_source_gaps",
+    "contract": "Expose missing sources and affected claims",
+    "id": "D05-F10"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.validate_rule",
+    "contract": "Check typed DSL, scope and references",
+    "id": "D06-F01"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.validate_reduction",
+    "contract": "Check direction, model and resource loss metadata",
+    "id": "D06-F02"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.apply_reduction",
+    "contract": "Derive solver implications in permitted direction",
+    "id": "D06-F03"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.derive_hardness",
+    "contract": "Propagate hardness only in supported reduction direction",
+    "id": "D06-F04"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.assess_assurance",
+    "contract": "Distinguish invalidated proof from demonstrated break",
+    "id": "D06-F05"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.infer",
+    "contract": "Compute deterministic bounded fact closure",
+    "id": "D06-F06"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.check_consistency",
+    "contract": "Identify contradictory literals and conflict paths",
+    "id": "D06-F07"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.explain_fact",
+    "contract": "Return minimal or explicit derivation proof path",
+    "id": "D06-F08"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.explain_non_derivation",
+    "contract": "List missing guards or absent rules, not a safety proof",
+    "id": "D06-F09"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.query_assertion_state",
+    "contract": "Return supported, refuted, unknown or conflict",
+    "id": "D06-F10"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.find_alternative_proofs",
+    "contract": "Retain independent derivations",
+    "id": "D06-F11"
+  },
+  {
+    "api": "cryptotaxonomy.reasoning.validate_scenario_overlay",
+    "contract": "Verify hypothetical assertions without baseline mutation",
+    "id": "D06-F12"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.create_scenario",
+    "contract": "Create immutable assumption and resource overlay",
+    "id": "D07-F01"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.evaluate_scenario",
+    "contract": "Return scoped independent consequence axes",
+    "id": "D07-F02"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.compare_scenarios",
+    "contract": "Compare consequences and assumptions across same or explicit snapshots",
+    "id": "D07-F03"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.combine_scenarios",
+    "contract": "Merge overlays with conflict detection",
+    "id": "D07-F04"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.list_affected_schemes",
+    "contract": "Report affected properties and parameters by consequence type",
+    "id": "D07-F05"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.list_invalidated_assumptions",
+    "contract": "Report assurance loss with proof path",
+    "id": "D07-F06"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.list_remaining_unknowns",
+    "contract": "Report unproven consequences and missing conditions",
+    "id": "D07-F07"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.reverse_stress",
+    "contract": "Find bounded minimal sufficient event sets with coverage limits",
+    "id": "D07-F08"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.scenario_sensitivity",
+    "contract": "Vary explicit event or resource assumptions",
+    "id": "D07-F09"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.explain_scenario",
+    "contract": "Provide evidence, hypothesis and scope traces",
+    "id": "D07-F10"
+  },
+  {
+    "api": "cryptotaxonomy.scenarios.replay_scenario",
+    "contract": "Reproduce result from pinned snapshot and input fingerprint",
+    "id": "D07-F11"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.dependency_graph",
+    "contract": "Export typed relationship graph",
+    "id": "D08-F01"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.inclusion_graph",
+    "contract": "Export proved class inclusions without misleading Venn claims",
+    "id": "D08-F02"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.attack_matrix",
+    "contract": "Show scenario by scheme-property consequence axis",
+    "id": "D08-F03"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.explanation_graph",
+    "contract": "Visualize proof path with rule and source labels",
+    "id": "D08-F04"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.export_json",
+    "contract": "Canonical structured result export",
+    "id": "D08-F05"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.export_csv",
+    "contract": "Flatten explicitly and protect spreadsheet formula fields",
+    "id": "D08-F06"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.export_dot",
+    "contract": "Deterministic graph source export",
+    "id": "D08-F07"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.export_svg",
+    "contract": "Render safe local graph or diagram",
+    "id": "D08-F08"
+  },
+  {
+    "api": "cryptotaxonomy.visualization.get_glossary",
+    "contract": "Explain acronym and concept at accessible depth",
+    "id": "D08-F09"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.validate_resource_model",
+    "contract": "Validate dimension units, provenance and parameter applicability",
+    "id": "D09-F01"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.estimate_resource_vector",
+    "contract": "Compute explicit model-based resource estimates, no execution",
+    "id": "D09-F02"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.compare_resource_vectors",
+    "contract": "Compare compatible resources or report incomparable",
+    "id": "D09-F03"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.check_budget",
+    "contract": "Evaluate feasibility against all required budget dimensions",
+    "id": "D09-F04"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.convert_compatible_units",
+    "contract": "Convert like dimensions with known conversion",
+    "id": "D09-F05"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.estimate_query_search",
+    "contract": "Compute idealized classical and quantum query counts for toy models",
+    "id": "D09-F06"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.compare_cost_bounds",
+    "contract": "Handle intervals and uncertain bounds",
+    "id": "D09-F07"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.resource_sensitivity",
+    "contract": "Vary model inputs and report interval and units",
+    "id": "D09-F08"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.select_nondominated_models",
+    "contract": "Pareto analysis without combining incompatible units",
+    "id": "D09-F09"
+  },
+  {
+    "api": "cryptotaxonomy.estimation.import_estimator_result",
+    "contract": "Normalize locally provided externally estimated values",
+    "id": "D09-F10"
+  },
+  {
+    "api": "cryptotaxonomy.risk.validate_combiner_contract",
+    "contract": "Require security notion, proof scope and conditions",
+    "id": "D10-F01"
+  },
+  {
+    "api": "cryptotaxonomy.risk.assess_hybrid_kem",
+    "contract": "Assess explicit KEM combiner under component shocks",
+    "id": "D10-F02"
+  },
+  {
+    "api": "cryptotaxonomy.risk.assess_hybrid_signature",
+    "contract": "Assess explicit AND/OR verification policy and shared dependencies",
+    "id": "D10-F03"
+  },
+  {
+    "api": "cryptotaxonomy.risk.common_risk_factors",
+    "contract": "Find shared assumptions and infrastructure dependencies",
+    "id": "D10-F04"
+  },
+  {
+    "api": "cryptotaxonomy.risk.factor_exposure",
+    "contract": "Compute multi-label exposure per factor with weights",
+    "id": "D10-F05"
+  },
+  {
+    "api": "cryptotaxonomy.risk.concentration_index",
+    "contract": "Compute HHI only under defined exclusive or fractional allocation",
+    "id": "D10-F06"
+  },
+  {
+    "api": "cryptotaxonomy.risk.compare_diversification",
+    "contract": "Compare portfolios with explicit denominators and unknowns",
+    "id": "D10-F07"
+  },
+  {
+    "api": "cryptotaxonomy.risk.portfolio_stress",
+    "contract": "Aggregate scoped impacts without double-counting assets",
+    "id": "D10-F08"
+  },
+  {
+    "api": "cryptotaxonomy.risk.reverse_portfolio_stress",
+    "contract": "Bounded minimal event sets for exposure target",
+    "id": "D10-F09"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.list_protocol_profiles",
+    "contract": "Enumerate versioned protocol and application profiles",
+    "id": "D11-F01"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.get_protocol_profile",
+    "contract": "Retrieve roles, conditions and reference sources",
+    "id": "D11-F02"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.map_protocol_dependencies",
+    "contract": "Map protocol roles to parameterized security properties",
+    "id": "D11-F03"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.assess_forward_secrecy",
+    "contract": "Assess scoped compromise and archival assumptions",
+    "id": "D11-F04"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.assess_pki",
+    "contract": "Separate signature trust from confidentiality",
+    "id": "D11-F05"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.assess_tls",
+    "contract": "Evaluate negotiated mode and authentication dependencies",
+    "id": "D11-F06"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.assess_ssh_vpn",
+    "contract": "Evaluate explicit profile without scanning",
+    "id": "D11-F07"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.assess_software_signing",
+    "contract": "Model signature and verification lifetime",
+    "id": "D11-F08"
+  },
+  {
+    "api": "cryptotaxonomy.protocols.assess_bitcoin_profile",
+    "contract": "Model abstract public-key exposure and signature/hash properties",
+    "id": "D11-F09"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.load_cbom",
+    "contract": "Load local versioned CycloneDX CBOM profile",
+    "id": "D12-F01"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.validate_cbom",
+    "contract": "Validate schema version, IDs and required fields",
+    "id": "D12-F02"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.normalize_cbom",
+    "contract": "Map aliases, parameters and asset relationships with provenance",
+    "id": "D12-F03"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.import_inventory",
+    "contract": "Load local generic JSON inventory",
+    "id": "D12-F04"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.resolve_inventory_asset",
+    "contract": "Resolve exact asset to parameter and property or unknown",
+    "id": "D12-F05"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.report_unmapped_assets",
+    "contract": "Return missing and ambiguous mappings",
+    "id": "D12-F06"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.inventory_coverage",
+    "contract": "Report known, unknown and unsupported coverage",
+    "id": "D12-F07"
+  },
+  {
+    "api": "cryptotaxonomy.cbom.export_normalized_inventory",
+    "contract": "Export canonical inventory retaining source lineage",
+    "id": "D12-F08"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.map_business_exposure",
+    "contract": "Trace property-specific impact to local assets and business roles",
+    "id": "D13-F01"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.assess_hndl",
+    "contract": "Evaluate archival and future capability assumptions",
+    "id": "D13-F02"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.assess_mosca",
+    "contract": "Evaluate X+Y>Z using explicit horizons and unknown handling",
+    "id": "D13-F03"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.assess_authenticity_horizon",
+    "contract": "Evaluate signature and trust-anchor lifetime separately",
+    "id": "D13-F04"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.prioritize_migration",
+    "contract": "Rank options with explicit policy and user weights",
+    "id": "D13-F05"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.migration_dependency_plan",
+    "contract": "Compute local dependency-constrained plan, no execution",
+    "id": "D13-F06"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.compare_migration_options",
+    "contract": "Compare residual exposure and resource tradeoffs",
+    "id": "D13-F07"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.assess_residual_risk",
+    "contract": "Assess remaining exposures after hypothetical migration",
+    "id": "D13-F08"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.report_governance",
+    "contract": "Generate local evidence-linked report",
+    "id": "D13-F09"
+  },
+  {
+    "api": "cryptotaxonomy.enterprise.make_synthetic_inventory",
+    "contract": "Generate deterministic fictitious profiles",
+    "id": "D13-F10"
+  },
+  {
+    "api": "cryptotaxonomy.integration.list_capabilities",
+    "contract": "Expose supported documented capability inventory",
+    "id": "D14-F01"
+  },
+  {
+    "api": "cryptotaxonomy.integration.validate_data_contracts",
+    "contract": "Check local data/schema versions and safe boundaries",
+    "id": "D14-F02"
+  },
+  {
+    "api": "cryptotaxonomy.integration.run_reference_recipe",
+    "contract": "Execute local reference analysis with explicit fixture",
+    "id": "D14-F03"
+  },
+  {
+    "api": "cryptotaxonomy.integration.verify_reproducibility",
+    "contract": "Check canonical snapshot and analysis fingerprints",
+    "id": "D14-F04"
+  },
+  {
+    "api": "cryptotaxonomy.integration.check_resource_integrity",
+    "contract": "Verify packaged immutable resource manifest",
+    "id": "D14-F05"
+  },
+  {
+    "api": "cryptotaxonomy.integration.build_report",
+    "contract": "Generate readable local report with references and caveats",
+    "id": "D14-F06"
+  },
+  {
+    "api": "cryptotaxonomy.integration.package_diagnostics",
+    "contract": "Report versions and optional dependency availability offline",
+    "id": "D14-F07"
+  }
+]

@@ -1,0 +1,16 @@
+Package: cryptotaxonomy
+Type: Package
+Title: Cryptographic Taxonomy and Post-Quantum Risk Scenarios
+Version: 0.1.0
+Authors@R: c(person("RiskDataScience GmbH", role = c("aut", "cph")),
+    person("Dr. Dimitrios", "Geromichalos", role = "cre", email = "riskdatascience@web.de"))
+Description: Explore computational complexity, cryptographic assumptions and
+    parameter-specific security properties with traceable conditional rules.
+    Compare post-quantum scenarios, inspect local CycloneDX cryptography bills
+    of materials (CBOM), measure concentration and plan migration using
+    explicit time horizons. Runs offline with synthetic or local inventories.
+License: GPL (>= 3)
+Copyright: 2026 RiskDataScience GmbH
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: digest, jsonlite

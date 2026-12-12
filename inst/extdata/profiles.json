@@ -1,0 +1,98 @@
+{
+  "cbom": {
+    "bomFormat": "CycloneDX",
+    "specVersion": "1.6",
+    "version": 1,
+    "components": [
+      {
+        "bom-ref": "archive",
+        "type": "cryptographic-asset",
+        "name": "ML-KEM-768",
+        "cryptoProperties": {
+          "assetType": "algorithm"
+        }
+      },
+      {
+        "bom-ref": "incomplete",
+        "type": "cryptographic-asset",
+        "name": "ML-KEM",
+        "cryptoProperties": {
+          "assetType": "algorithm"
+        }
+      },
+      {
+        "bom-ref": "unclassified",
+        "type": "cryptographic-asset",
+        "name": "Example-X",
+        "cryptoProperties": {
+          "assetType": "algorithm"
+        }
+      },
+      {
+        "bom-ref": "app",
+        "type": "application",
+        "name": "synthetic"
+      }
+    ],
+    "dependencies": [
+      {
+        "ref": "app",
+        "dependsOn": [
+          "archive"
+        ]
+      }
+    ]
+  },
+  "toy_rules": [
+    {
+      "id": "ab",
+      "premises": [
+        "A",
+        "B"
+      ],
+      "conclusion": "T",
+      "source": "hypothesis"
+    },
+    {
+      "id": "c",
+      "premises": [
+        "C"
+      ],
+      "conclusion": "T",
+      "source": "hypothesis"
+    }
+  ],
+  "kem": {
+    "components": [
+      "A",
+      "B"
+    ],
+    "property": "IND-CCA",
+    "adversary": "test",
+    "proof": "toy",
+    "scope": "local",
+    "policy": "robust",
+    "guards": {
+      "authentication": true,
+      "kdf": true,
+      "shared": true
+    }
+  },
+  "signature": {
+    "components": [
+      "A",
+      "B"
+    ],
+    "property": "EUF-CMA",
+    "adversary": "test",
+    "proof": "toy",
+    "scope": "local",
+    "policy": "both",
+    "guards": {
+      "binding": true,
+      "shared": true,
+      "verifier": true,
+      "downgrade": true
+    }
+  }
+}

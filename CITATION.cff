@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite CryptoTaxonomy and the snapshot identifier used for the analysis."
+title: "CryptoTaxonomy for R"
+type: software
+authors:
+  - name: RiskDataScience GmbH
+contact:
+  - family-names: Geromichalos
+    given-names: Dimitrios
+    email: riskdatascience@web.de
+version: 0.1.0
+license: GPL-3.0-or-later
+keywords:
+  - cryptography
+  - post-quantum risk
+  - CBOM
+  - complexity theory
+  - reverse stress testing

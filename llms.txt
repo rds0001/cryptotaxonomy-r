@@ -1,0 +1,18 @@
+# CryptoTaxonomy for R
+
+> Offline cryptographic taxonomy, conditional post-quantum scenarios, CycloneDX CBOM and migration planning.
+
+Read the model assumptions before reporting exposure. Preserve UNKNOWN and CONFLICT. Use only sanitized local metadata.
+
+- [API contracts](inst/extdata/api.json)
+- [Exchange schemas](inst/extdata/contracts.json)
+- [Snapshot integrity](inst/extdata/manifest.json)
+- [API](inst/guide/API.md)
+- [Catalog](inst/guide/Catalog.md)
+- [Deutsch](inst/guide/Deutsch.md)
+- [Glossary](inst/guide/Glossary.md)
+- [Guide](inst/guide/Guide.md)
+- [Reasoning](inst/guide/Reasoning.md)
+- [Recipes](inst/guide/Recipes.md)
+- [Risk](inst/guide/Risk.md)
+- [Sources](inst/guide/Sources.md)

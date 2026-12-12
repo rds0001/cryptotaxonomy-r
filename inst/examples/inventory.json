@@ -1,0 +1,5 @@
+{"schema_version":"1.0","assets":[
+  {"id":"records","algorithm":"ML-KEM","parameter":"768","property":"confidentiality","weight":6,"role":"archive"},
+  {"id":"updates","algorithm":"ML-DSA-65","property":"authenticity","weight":3,"role":"firmware"},
+  {"id":"unknown","role":"unclassified","weight":1}
+]}

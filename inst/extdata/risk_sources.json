@@ -1,0 +1,124 @@
+{
+  "sources": {
+    "RISK-GROVER": {
+      "title": "Grover, 1998",
+      "url": "https://arxiv.org/abs/quant-ph/9809029",
+      "locator": "Abstract",
+      "scope": "Single marked item, square-root query order and separate gate counts",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-QUERIES": {
+      "title": "Arunachalam and de Wolf",
+      "url": "https://arxiv.org/abs/1512.07550",
+      "locator": "Abstract",
+      "scope": "Single marked item, square-root query order and separate gate counts",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-HHI": {
+      "title": "DOJ, Herfindahl-Hirschman Index",
+      "url": "https://www.justice.gov/atr/herfindahl-hirschman-index",
+      "locator": "Definition",
+      "scope": "Sum of squared shares, rescaled here to unit fractions without market thresholds",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-MOSCA": {
+      "title": "Mosca, Prosperity and Resilience in the Quantum Era",
+      "url": "https://tec.gov.in/pdf/QC/Prof.%20Michele%20Mosca_1_3.pdf#page=11",
+      "locator": "The Mosca Equation, p. 11",
+      "scope": "Confidentiality window, migration time and hypothetical capability horizon",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-BSI": {
+      "title": "BSI market survey",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Crypto/Marktumfrage_EN_Kryptografie_Quantencomputing.pdf#page=17",
+      "locator": "p. 17",
+      "scope": "Confidentiality window, migration time and hypothetical capability horizon",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC9794": {
+      "title": "RFC 9794",
+      "url": "https://www.rfc-editor.org/rfc/rfc9794.html",
+      "locator": "Hybrid terminology and security considerations",
+      "scope": "Dependency on combiner and adversary. No generic proof assumed",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC9955": {
+      "title": "RFC 9955",
+      "url": "https://www.rfc-editor.org/rfc/rfc9955.html",
+      "locator": "Introduction",
+      "scope": "Dependency on combiner and adversary. No generic proof assumed",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC8446": {
+      "title": "RFC 8446",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+      "locator": "Sections 1.2, 2, E.1",
+      "scope": "Certificate-authenticated ephemeral TLS 1.3 without early data, historical TLS 1.2 RSA key transport",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC5246": {
+      "title": "RFC 5246",
+      "url": "https://www.rfc-editor.org/rfc/rfc5246.html",
+      "locator": "F.1.1",
+      "scope": "Certificate-authenticated ephemeral TLS 1.3 without early data, historical TLS 1.2 RSA key transport",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC5280": {
+      "title": "RFC 5280",
+      "url": "https://www.rfc-editor.org/rfc/rfc5280.html",
+      "locator": "Section 6",
+      "scope": "Trust anchor and certificate path",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC4253": {
+      "title": "RFC 4253",
+      "url": "https://www.rfc-editor.org/rfc/rfc4253.html",
+      "locator": "Section 7.1",
+      "scope": "SSH host authentication and key exchange, IKEv2 initialization and authentication",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC7296": {
+      "title": "RFC 7296",
+      "url": "https://www.rfc-editor.org/rfc/rfc7296.html",
+      "locator": "Section 1.2",
+      "scope": "SSH host authentication and key exchange, IKEv2 initialization and authentication",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-RFC9124": {
+      "title": "RFC 9124",
+      "url": "https://www.rfc-editor.org/rfc/rfc9124.html",
+      "locator": "Section 3.15",
+      "scope": "Signed firmware manifest",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-BTC": {
+      "title": "Bitcoin developer guide",
+      "url": "https://developer.bitcoin.org/devguide/transactions.html",
+      "locator": "P2PKH Script Validation",
+      "scope": "Key hash in an output and key disclosure at spend",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    },
+    "RISK-CDX16": {
+      "title": "CycloneDX 1.6",
+      "url": "https://cyclonedx.org/docs/1.6/json/",
+      "locator": "components.cryptoProperties.algorithmProperties.parameterSetIdentifier and dependencies",
+      "scope": "Restricted local metadata profile",
+      "review": "SOURCE_CHECKED",
+      "accessed_at": "2026-12-12"
+    }
+  }
+}

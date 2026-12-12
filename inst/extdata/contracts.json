@@ -1,0 +1,586 @@
+{
+  "SourceRecord": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "SourceRecord",
+    "type": "object",
+    "required": [
+      "title",
+      "url",
+      "locator"
+    ],
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "Statement": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Statement",
+    "type": "object",
+    "required": [
+      "id",
+      "subject",
+      "status",
+      "known",
+      "valid_from",
+      "source"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "subject": {
+        "type": "string",
+        "minLength": 1
+      },
+      "status": {
+        "type": "string",
+        "minLength": 1
+      },
+      "known": {
+        "type": "string",
+        "minLength": 1
+      },
+      "valid_from": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "ProblemVariant": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "ProblemVariant",
+    "type": "object",
+    "required": [
+      "id",
+      "family",
+      "task",
+      "model",
+      "distribution",
+      "parameters",
+      "variant",
+      "source"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "family": {
+        "type": "string",
+        "minLength": 1
+      },
+      "task": {
+        "type": "string",
+        "minLength": 1
+      },
+      "model": {
+        "type": "string",
+        "minLength": 1
+      },
+      "distribution": {
+        "type": "string",
+        "minLength": 1
+      },
+      "parameters": {
+        "type": "string",
+        "minLength": 1
+      },
+      "variant": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "Reduction": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Reduction",
+    "type": "object",
+    "required": [
+      "left",
+      "right",
+      "model",
+      "error",
+      "loss",
+      "source"
+    ],
+    "properties": {
+      "left": {
+        "type": "string",
+        "minLength": 1
+      },
+      "right": {
+        "type": "string",
+        "minLength": 1
+      },
+      "model": {
+        "type": "string",
+        "minLength": 1
+      },
+      "error": {
+        "type": "string",
+        "minLength": 1
+      },
+      "loss": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "Rule": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Rule",
+    "type": "object",
+    "required": [
+      "id",
+      "premises",
+      "conclusion",
+      "source"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "premises": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "conclusion": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "Scheme": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Scheme",
+    "type": "object",
+    "required": [
+      "id",
+      "primitive",
+      "family",
+      "goals",
+      "factors",
+      "status",
+      "source"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "primitive": {
+        "type": "string",
+        "minLength": 1
+      },
+      "family": {
+        "type": "string",
+        "minLength": 1
+      },
+      "goals": {
+        "type": "array"
+      },
+      "factors": {
+        "type": "array"
+      },
+      "status": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "ParameterSet": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "ParameterSet",
+    "type": "object",
+    "required": [
+      "id",
+      "scheme",
+      "source"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scheme": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "AttackModel": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "AttackModel",
+    "type": "object",
+    "required": [
+      "id",
+      "execution",
+      "targets",
+      "prerequisites",
+      "sources"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "execution": {
+        "type": "string",
+        "minLength": 1
+      },
+      "targets": {
+        "type": "array"
+      },
+      "prerequisites": {
+        "type": "array"
+      },
+      "sources": {
+        "type": "array"
+      }
+    }
+  },
+  "Scenario": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Scenario",
+    "type": "object",
+    "required": [
+      "schema_version",
+      "events",
+      "discovery",
+      "resources"
+    ],
+    "properties": {
+      "schema_version": {
+        "type": "string",
+        "minLength": 1,
+        "const": "1"
+      },
+      "events": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "discovery": {
+        "type": "string",
+        "minLength": 1,
+        "enum": [
+          "human",
+          "AI-assisted",
+          "AI-generated",
+          "mixed"
+        ]
+      },
+      "resources": {
+        "type": "object"
+      }
+    },
+    "additionalProperties": false
+  },
+  "ResourceVector": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "ResourceVector",
+    "type": "object",
+    "required": [
+      "model",
+      "source",
+      "parameter",
+      "dimensions"
+    ],
+    "properties": {
+      "model": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "parameter": {
+        "type": "string",
+        "minLength": 1
+      },
+      "dimensions": {
+        "type": "object"
+      }
+    }
+  },
+  "AnalysisResult": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "AnalysisResult",
+    "type": "object",
+    "required": [
+      "snapshot_id",
+      "scenario",
+      "facts",
+      "proofs",
+      "conflicts",
+      "rules",
+      "fingerprint"
+    ],
+    "properties": {
+      "snapshot_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scenario": {
+        "type": "object"
+      },
+      "facts": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "proofs": {
+        "type": "object"
+      },
+      "conflicts": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "rules": {
+        "type": "array"
+      },
+      "fingerprint": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "ProtocolProfile": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "ProtocolProfile",
+    "type": "object",
+    "required": [
+      "id",
+      "roles"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "roles": {
+        "type": "object"
+      }
+    }
+  },
+  "Asset": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Asset",
+    "type": "object",
+    "required": [
+      "id"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "Exposure": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Exposure",
+    "type": "object",
+    "required": [
+      "id",
+      "paths",
+      "state"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "paths": {
+        "type": "array"
+      },
+      "state": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "MigrationOption": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "MigrationOption",
+    "type": "object",
+    "required": [
+      "id",
+      "cost",
+      "duration",
+      "replacements"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "cost": {
+        "type": "number",
+        "minimum": 0
+      },
+      "duration": {
+        "type": "number",
+        "minimum": 0
+      },
+      "replacements": {
+        "type": "object"
+      }
+    }
+  },
+  "Snapshot": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Snapshot",
+    "type": "object",
+    "required": [
+      "id",
+      "schema_version",
+      "knowledge_as_of",
+      "catalog",
+      "rules",
+      "history"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "schema_version": {
+        "type": "string",
+        "minLength": 1,
+        "const": "1"
+      },
+      "knowledge_as_of": {
+        "type": "string",
+        "minLength": 1
+      },
+      "catalog": {
+        "type": "object"
+      },
+      "rules": {
+        "type": "object"
+      },
+      "history": {
+        "type": "object"
+      }
+    }
+  },
+  "EvidenceRecord": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "EvidenceRecord",
+    "type": "object",
+    "required": [
+      "id",
+      "url",
+      "locator"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "CombinerContract": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "CombinerContract",
+    "type": "object",
+    "required": [
+      "components",
+      "property",
+      "adversary",
+      "scope",
+      "proof",
+      "policy",
+      "guards"
+    ],
+    "properties": {
+      "components": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "property": {
+        "type": "string",
+        "minLength": 1
+      },
+      "adversary": {
+        "type": "string",
+        "minLength": 1
+      },
+      "scope": {
+        "type": "string",
+        "minLength": 1
+      },
+      "proof": {
+        "type": "string",
+        "minLength": 1
+      },
+      "policy": {
+        "type": "string",
+        "minLength": 1
+      },
+      "guards": {
+        "type": "object"
+      }
+    }
+  }
+}

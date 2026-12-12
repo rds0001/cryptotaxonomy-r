@@ -1,0 +1,155 @@
+{
+  "sources": {
+    "R-SET": {
+      "title": "S. Sylvestre, Elementary Foundations",
+      "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Foundations%3A_An_Introduction_to_Topics_in_Discrete_Mathematics_%28Sylvestre%29/09%3A_Sets/9.03%3A_Subsets_and_equality_of_sets",
+      "locator": "9.3, subset and equality tests",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    },
+    "R-RSA": {
+      "title": "RFC 8017 (2016), PKCS #1 v2.2",
+      "url": "https://www.rfc-editor.org/rfc/rfc8017",
+      "locator": "3.1 and 3.2, valid public and private keys",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    },
+    "R-EC": {
+      "title": "RFC 6090 (2011), Fundamental ECC Algorithms",
+      "url": "https://www.rfc-editor.org/rfc/rfc6090",
+      "locator": "3.3 and 4, parameter binding and ECDH",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    },
+    "R-Q": {
+      "title": "P. Shor, Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
+      "url": "https://arxiv.org/abs/quant-ph/9508027v2",
+      "locator": "v2 (1996) abstract, asymptotic randomized quantum model",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    },
+    "R-SAT": {
+      "title": "Arora and Barak, Computational Complexity (2006 draft)",
+      "url": "https://theory.cs.princeton.edu/complexity/bookWebNov06.pdf",
+      "locator": "2.4 Decision versus search, p. 51, SAT",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    },
+    "R-AMP": {
+      "title": "Cornell CS 6810 Spring 2026",
+      "url": "https://www.cs.cornell.edu/courses/cs6810/2026sp/lec14.pdf",
+      "locator": "Lecture 14, p. 1, independent repetition and majority",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    },
+    "R-RED": {
+      "title": "K. Sutner, Polynomial Time",
+      "url": "https://www.cs.cmu.edu/~15455/pdf/060-polynomial.pdf",
+      "locator": "Weak Reductions, slide 44, polynomial many-one reductions",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    },
+    "R-HIER": {
+      "title": "Caltech CS21 (2026), Time Hierarchy Theorem",
+      "url": "https://users.cms.caltech.edu/~umans/cs21/lec18.pdf",
+      "locator": "Lecture 18, slides 13-16, deterministic time hierarchy",
+      "retrieved": "2026-12-12",
+      "review": "SOURCE_CHECKED",
+      "rights": "Reference only"
+    }
+  },
+  "rules": [
+    {
+      "id": "RSA2048",
+      "premises": [
+        "practical:factoring:RSA-2048"
+      ],
+      "conclusion": "break:RSA-2048:key-recovery",
+      "source": "R-RSA",
+      "scope": "Valid RSA keys of 2048 modulus bits only. The hypothesis covers arbitrary matching moduli and sufficient resources for all processing.",
+      "kind": "conditional",
+      "version": "1",
+      "review": "SOURCE_CHECKED"
+    },
+    {
+      "id": "P256",
+      "premises": [
+        "practical:ECDLP:P-256"
+      ],
+      "conclusion": "break:P-256:key-recovery",
+      "source": "R-EC",
+      "scope": "All valid P-256 public points in the specified generator subgroup only. The hypothesis includes sufficient resources for all processing.",
+      "kind": "conditional",
+      "version": "1",
+      "review": "SOURCE_CHECKED"
+    },
+    {
+      "id": "SHOR-FACTOR",
+      "premises": [
+        "theory:Shor"
+      ],
+      "conclusion": "asymptotic:quantum:factoring",
+      "source": "R-Q",
+      "scope": "Randomized polynomial time in input length on a hypothetical quantum computer.",
+      "kind": "conditional",
+      "version": "1",
+      "review": "SOURCE_CHECKED"
+    },
+    {
+      "id": "SHOR-DLP",
+      "premises": [
+        "theory:Shor"
+      ],
+      "conclusion": "asymptotic:quantum:prime-field-DLP",
+      "source": "R-Q",
+      "scope": "Randomized quantum polynomial time in the prime field model.",
+      "kind": "conditional",
+      "version": "1",
+      "review": "SOURCE_CHECKED"
+    },
+    {
+      "id": "SAT-CLASSICAL",
+      "premises": [
+        "in:NP:P"
+      ],
+      "conclusion": "search:SAT:P",
+      "source": "R-SAT",
+      "scope": "Polynomial SAT search via prefix queries with exact decisions.",
+      "kind": "conditional",
+      "version": "1",
+      "review": "SOURCE_CHECKED"
+    },
+    {
+      "id": "SAT-ERROR",
+      "premises": [
+        "in:NP:BQP"
+      ],
+      "conclusion": "decision:SAT:amplified",
+      "source": "R-AMP",
+      "scope": "Assume independent bounded-error repetitions on every SAT prefix instance. For n variables require error at most 1/(3(n+1)) per query.",
+      "kind": "conditional",
+      "version": "1",
+      "review": "SOURCE_CHECKED"
+    },
+    {
+      "id": "SAT-QUANTUM",
+      "premises": [
+        "decision:SAT:amplified",
+        "in:NP:BQP"
+      ],
+      "conclusion": "search:SAT:quantum",
+      "source": "R-SAT",
+      "scope": "At most n+1 polynomial-time quantum prefix queries followed by witness verification. Union bound gives total error at most 1/3 under the amplification premise.",
+      "kind": "conditional",
+      "version": "1",
+      "review": "SOURCE_CHECKED"
+    }
+  ]
+}

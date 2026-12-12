@@ -1,0 +1,5 @@
+bibentry("Manual",
+  title = "CryptoTaxonomy for R: Cryptographic Inventory and Post-Quantum Risk Analysis",
+  author = person("RiskDataScience GmbH"),
+  year = "2026",
+  note = paste("R package version", meta$Version))

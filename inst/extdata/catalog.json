@@ -1,0 +1,2272 @@
+{
+  "sources": {
+    "CAT-W": {
+      "title": "Watrous, Quantum Computational Complexity",
+      "url": "https://cs.uwaterloo.ca/~watrous/Papers/QuantumComputationalComplexity.pdf",
+      "locator": "BQP and concluding class diagram",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-A": {
+      "title": "Arora and Barak, Computational Complexity",
+      "url": "https://theory.cs.princeton.edu/complexity/bookWebNov06.pdf",
+      "locator": "Chapter 2, especially 2.4 Decision versus search",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-S": {
+      "title": "Sedgewick and Wayne, Algorithms 4e",
+      "url": "https://algs4.cs.princeton.edu/66intractability/",
+      "locator": "6.6, FP and FNP",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-E": {
+      "title": "Demaine et al., hardness draft 2025-01-29",
+      "url": "https://hardness.mit.edu/drafts/2025-01-29.pdf",
+      "locator": "p. 162, ETH and SETH",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-SAM": {
+      "title": "Aaronson, The equivalence of sampling and searching",
+      "url": "https://arxiv.org/abs/1009.5104",
+      "locator": "Abstract",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-H": {
+      "title": "Handbook of Applied Cryptography",
+      "url": "https://cacr.uwaterloo.ca/hac/about/chap3.pdf",
+      "locator": "3.2-3.7, Fact 3.30",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-BS": {
+      "title": "Boneh and Shoup 0.4",
+      "url": "https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_4.pdf",
+      "locator": "Chapters 2-4, 6-8, 11-13",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-BLS": {
+      "title": "BLS signatures draft 07",
+      "url": "https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-bls-signature-07",
+      "locator": "Sections 1-2",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-L": {
+      "title": "Regev, On lattices",
+      "url": "https://arxiv.org/abs/2401.03703",
+      "locator": "Abstract, worst-case lattice problems",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-LV": {
+      "title": "Lattice-based cryptography",
+      "url": "https://cryptography101.ca/wp-content/uploads/lattice-based-cryptography.pdf",
+      "locator": "2.5.1-3.2",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-SV": {
+      "title": "Grover's oracle for SVP",
+      "url": "https://arxiv.org/pdf/2402.13895",
+      "locator": "2.2, enumeration and sieving",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-D": {
+      "title": "Carrier et al., Statistical decoding 2.0",
+      "url": "https://arxiv.org/abs/2208.02201",
+      "locator": "Abstract",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-R3": {
+      "title": "NIST IR 8413 upd1",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8413-upd1.pdf",
+      "locator": "Round 3 candidate assessments and key size tables",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-R4": {
+      "title": "NIST IR 8545",
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8545.pdf",
+      "locator": "Fourth round selections and SIKE, pp. 22-23 PDF and tables 7-8",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-FD": {
+      "title": "Perlner, FN-DSA presentation",
+      "url": "https://csrc.nist.gov/csrc/media/presentations/2025/fips-206-fn-dsa-%28falcon%29/images-media/fips_206-perlner_2.1.pdf",
+      "locator": "Slide 3",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-F203": {
+      "title": "FIPS 203",
+      "url": "https://nvlpubs.nist.gov/nistpubs/fips/NIST.FIPS.203.pdf",
+      "locator": "Section 8, tables 2 and 3",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-F204": {
+      "title": "FIPS 204",
+      "url": "https://nvlpubs.nist.gov/nistpubs/fips/NIST.FIPS.204.pdf",
+      "locator": "Sections 2-4, tables 1 and 2",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-F205": {
+      "title": "FIPS 205",
+      "url": "https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.205.pdf",
+      "locator": "Table 2 and note 22",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-F186": {
+      "title": "NIST release of DSS and curves",
+      "url": "https://csrc.nist.gov/news/2023/nist-releases-fips-186-5-and-sp-800-186",
+      "locator": "Publication announcement",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-SP57": {
+      "title": "NIST SP 800-57 part 1 revision 5",
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-57pt1r5.pdf",
+      "locator": "Table 2, conventional estimated maximum strengths",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-SP208": {
+      "title": "NIST SP 800-208",
+      "url": "https://csrc.nist.gov/pubs/sp/800/208/final",
+      "locator": "Sections 4 and 5, Tables 2 and 10 (SHA-256)",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-HASH": {
+      "title": "NIST hash functions",
+      "url": "https://csrc.nist.gov/Projects/Hash-Functions",
+      "locator": "Approved hash functions",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-QKD1": {
+      "title": "Quantum key distribution with imperfections",
+      "url": "https://arxiv.org/pdf/2602.05057",
+      "locator": "Abstract",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-QKD2": {
+      "title": "Authentication in security proofs for QKD",
+      "url": "https://arxiv.org/abs/2601.17960",
+      "locator": "Abstract",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-SH": {
+      "title": "Shor, Polynomial-time algorithms",
+      "url": "https://arxiv.org/abs/quant-ph/9508027",
+      "locator": "Abstract",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-EC": {
+      "title": "Roetteler et al., ECDLP resource estimates",
+      "url": "https://arxiv.org/abs/1706.06752",
+      "locator": "Abstract",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-GR": {
+      "title": "Grover, A fast quantum mechanical algorithm",
+      "url": "https://arxiv.org/abs/quant-ph/9605043",
+      "locator": "Abstract",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-RFC8017": {
+      "title": "PKCS 1 v2.2",
+      "url": "https://www.rfc-editor.org/rfc/rfc8017",
+      "locator": "7.1, 8.1",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-RFC7748": {
+      "title": "Elliptic curves for security",
+      "url": "https://www.rfc-editor.org/rfc/rfc7748",
+      "locator": "5-6",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-RFC8439": {
+      "title": "ChaCha20 and Poly1305",
+      "url": "https://www.rfc-editor.org/rfc/rfc8439",
+      "locator": "2",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-RFC5869": {
+      "title": "HKDF",
+      "url": "https://www.rfc-editor.org/rfc/rfc5869",
+      "locator": "2",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    },
+    "CAT-BS5": {
+      "title": "Boneh and Shoup 0.5",
+      "url": "https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_5.pdf",
+      "locator": "BLS signatures with co-CDH, p. 636 PDF",
+      "retrieved": "2026-12-12",
+      "review": "SELECTED_PASSAGES",
+      "rights": "Reference only"
+    }
+  },
+  "classes": {
+    "P": {
+      "id": "P",
+      "definition": "Deterministic polynomial time.",
+      "kind": "decision",
+      "source": "CAT-A"
+    },
+    "NP": {
+      "id": "NP",
+      "definition": "A positive instance has a polynomial-length certificate checked in deterministic polynomial time.",
+      "kind": "decision",
+      "source": "CAT-A"
+    },
+    "coNP": {
+      "id": "coNP",
+      "definition": "The complement belongs to NP.",
+      "kind": "decision",
+      "source": "CAT-A"
+    },
+    "BPP": {
+      "id": "BPP",
+      "definition": "Classical randomized polynomial time with error at most 1/3 on each input.",
+      "kind": "decision",
+      "source": "CAT-W"
+    },
+    "BQP": {
+      "id": "BQP",
+      "definition": "Uniform polynomial-size quantum circuits with error at most 1/3 on each input.",
+      "kind": "decision",
+      "source": "CAT-W"
+    },
+    "PSPACE": {
+      "id": "PSPACE",
+      "definition": "Deterministic polynomial workspace.",
+      "kind": "decision",
+      "source": "CAT-W"
+    },
+    "EXP": {
+      "id": "EXP",
+      "definition": "Deterministic time bounded by two raised to a polynomial in input length.",
+      "kind": "decision",
+      "source": "CAT-A"
+    },
+    "FP": {
+      "id": "FP",
+      "definition": "Functions computed in deterministic polynomial time.",
+      "kind": "function",
+      "source": "CAT-S"
+    },
+    "FNP": {
+      "id": "FNP",
+      "definition": "Find a witness for a polynomially balanced, polynomial-time checkable relation when one exists.",
+      "kind": "search",
+      "source": "CAT-S"
+    }
+  },
+  "inclusions": [
+    [
+      "P",
+      "BPP",
+      "CAT-W"
+    ],
+    [
+      "BPP",
+      "BQP",
+      "CAT-W"
+    ],
+    [
+      "BQP",
+      "PSPACE",
+      "CAT-W"
+    ],
+    [
+      "PSPACE",
+      "EXP",
+      "CAT-W"
+    ],
+    [
+      "P",
+      "NP",
+      "CAT-A"
+    ],
+    [
+      "P",
+      "coNP",
+      "CAT-A"
+    ],
+    [
+      "NP",
+      "PSPACE",
+      "CAT-W"
+    ],
+    [
+      "coNP",
+      "PSPACE",
+      "CAT-A"
+    ]
+  ],
+  "hypotheses": {
+    "ETH": {
+      "id": "ETH",
+      "definition": "For 3-SAT the infimum deterministic time exponent in variable count is positive.",
+      "status": "CONJECTURED",
+      "source": "CAT-E"
+    },
+    "SETH": {
+      "id": "SETH",
+      "definition": "The infimum base-two exponent for k-SAT, in variable count, approaches one as k grows.",
+      "status": "CONJECTURED",
+      "source": "CAT-E"
+    }
+  },
+  "problems": {
+    "FACTORING": {
+      "id": "FACTORING",
+      "family": "integer",
+      "source": "CAT-H",
+      "task": "factor a composite",
+      "parameters": "bit length and factor distribution",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "RSA-INVERSION": {
+      "id": "RSA-INVERSION",
+      "family": "integer",
+      "source": "CAT-H",
+      "task": "invert the RSA permutation",
+      "parameters": "Modulus with two distinct odd primes, valid public exponent and image distribution",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "DLP": {
+      "id": "DLP",
+      "family": "finite-field",
+      "source": "CAT-H",
+      "task": "recover a discrete logarithm",
+      "parameters": "cyclic subgroup and generator",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "CDH": {
+      "id": "CDH",
+      "family": "finite-field",
+      "source": "CAT-BS",
+      "task": "compute the shared group element",
+      "parameters": "cyclic subgroup and exponents",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "DDH": {
+      "id": "DDH",
+      "family": "finite-field",
+      "source": "CAT-BS",
+      "task": "distinguish DH tuples from random tuples",
+      "parameters": "cyclic subgroup and tuple distribution",
+      "model": "decision",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "ECDLP": {
+      "id": "ECDLP",
+      "family": "elliptic",
+      "source": "CAT-EC",
+      "task": "recover a scalar from a point",
+      "parameters": "curve and subgroup",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "ECDH": {
+      "id": "ECDH",
+      "family": "elliptic",
+      "source": "CAT-RFC7748",
+      "task": "compute the shared point",
+      "parameters": "curve and subgroup",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "ECDDH": {
+      "id": "ECDDH",
+      "family": "elliptic",
+      "source": "CAT-BS",
+      "task": "distinguish elliptic DH tuples",
+      "parameters": "curve and subgroup",
+      "model": "decision",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "CO-CDH": {
+      "id": "CO-CDH",
+      "family": "pairing",
+      "source": "CAT-BS5",
+      "task": "transfer a hidden scalar across source groups",
+      "parameters": "paired groups and available images",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "LWE": {
+      "id": "LWE",
+      "family": "lattice",
+      "source": "CAT-L",
+      "task": "recover a secret from noisy linear samples",
+      "parameters": "dimension, modulus, noise and sample count",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "RLWE": {
+      "id": "RLWE",
+      "family": "lattice",
+      "source": "CAT-R3",
+      "task": "distinguish noisy ring samples",
+      "parameters": "ring, modulus and error law",
+      "model": "decision",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "MLWE": {
+      "id": "MLWE",
+      "family": "lattice",
+      "source": "CAT-F204",
+      "task": "distinguish noisy module samples",
+      "parameters": "ring, rank, modulus and error law",
+      "model": "decision",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "SIS": {
+      "id": "SIS",
+      "family": "lattice",
+      "source": "CAT-F204",
+      "task": "find a short nonzero modular kernel vector",
+      "parameters": "norm, dimensions, modulus and bound",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "MSIS": {
+      "id": "MSIS",
+      "family": "lattice",
+      "source": "CAT-F204",
+      "task": "find a short nonzero module relation",
+      "parameters": "ring, rank, modulus and norm",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "SelfTargetMSIS": {
+      "id": "SelfTargetMSIS",
+      "family": "lattice",
+      "source": "CAT-F204",
+      "task": "satisfy a hash-dependent short relation",
+      "parameters": "ML-DSA parameters and oracle model",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "NTRU-SEARCH": {
+      "id": "NTRU-SEARCH",
+      "family": "lattice",
+      "source": "CAT-R3",
+      "task": "recover a short polynomial relation",
+      "parameters": "ring, modulus and key distribution",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "SVP": {
+      "id": "SVP",
+      "family": "lattice",
+      "source": "CAT-LV",
+      "task": "find a shortest nonzero vector",
+      "parameters": "basis and norm",
+      "model": "search",
+      "distribution": "worst-case",
+      "variant": "exact"
+    },
+    "GapSVP": {
+      "id": "GapSVP",
+      "family": "lattice",
+      "source": "CAT-L",
+      "task": "distinguish promised shortest-length ranges",
+      "parameters": "norm, threshold and gap",
+      "model": "decision",
+      "distribution": "worst-case",
+      "variant": "promise"
+    },
+    "CVP": {
+      "id": "CVP",
+      "family": "lattice",
+      "source": "CAT-LV",
+      "task": "find a closest vector to a target",
+      "parameters": "basis, target and norm",
+      "model": "search",
+      "distribution": "worst-case",
+      "variant": "exact"
+    },
+    "BDD": {
+      "id": "BDD",
+      "family": "lattice",
+      "source": "CAT-L",
+      "task": "decode a target within a promised radius",
+      "parameters": "basis, norm and radius",
+      "model": "search",
+      "distribution": "worst-case",
+      "variant": "promise"
+    },
+    "SIVP": {
+      "id": "SIVP",
+      "family": "lattice",
+      "source": "CAT-L",
+      "task": "find short linearly independent vectors of full rank",
+      "parameters": "dimension, norm and approximation factor",
+      "model": "search",
+      "distribution": "worst-case",
+      "variant": "approximate"
+    },
+    "DECODING": {
+      "id": "DECODING",
+      "family": "code",
+      "source": "CAT-D",
+      "task": "recover a low-weight error",
+      "parameters": "code ensemble, length, rate and weight",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "LPN": {
+      "id": "LPN",
+      "family": "code",
+      "source": "CAT-D",
+      "task": "recover parity with noise",
+      "parameters": "noise rate, samples and dimension",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "MQ": {
+      "id": "MQ",
+      "family": "multivariate",
+      "source": "CAT-R3",
+      "task": "solve simultaneous quadratic equations",
+      "parameters": "field, equation count and variables",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "ISOGENY": {
+      "id": "ISOGENY",
+      "family": "isogeny",
+      "source": "CAT-R4",
+      "task": "find an isogeny between given curves",
+      "parameters": "degree, field and auxiliary information",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "PREIMAGE": {
+      "id": "PREIMAGE",
+      "family": "hash",
+      "source": "CAT-HASH",
+      "task": "find an input for a given digest",
+      "parameters": "function and target distribution",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "SECOND-PREIMAGE": {
+      "id": "SECOND-PREIMAGE",
+      "family": "hash",
+      "source": "CAT-HASH",
+      "task": "find a different input with the same digest",
+      "parameters": "function and input distribution",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "COLLISION": {
+      "id": "COLLISION",
+      "family": "hash",
+      "source": "CAT-HASH",
+      "task": "find any distinct inputs with equal digest",
+      "parameters": "function and domain",
+      "model": "search",
+      "distribution": "chosen",
+      "variant": "exact"
+    },
+    "PRF": {
+      "id": "PRF",
+      "family": "symmetric",
+      "source": "CAT-BS",
+      "task": "distinguish a keyed function from a random function",
+      "parameters": "key and oracle access",
+      "model": "decision",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "PRP": {
+      "id": "PRP",
+      "family": "symmetric",
+      "source": "CAT-BS",
+      "task": "distinguish a keyed permutation from a random permutation",
+      "parameters": "key, domain and oracle access",
+      "model": "decision",
+      "distribution": "ensemble",
+      "variant": "exact"
+    },
+    "OWF": {
+      "id": "OWF",
+      "family": "general",
+      "source": "CAT-BS",
+      "task": "invert a function on a randomly generated image",
+      "parameters": "input sampler and security parameter",
+      "model": "search",
+      "distribution": "ensemble",
+      "variant": "exact"
+    }
+  },
+  "relations": [
+    {
+      "left": "RSA-INVERSION",
+      "right": "FACTORING",
+      "source": "CAT-H",
+      "scope": "Same valid RSA instance with two distinct odd primes and a valid exponent",
+      "model": "classical deterministic wrapper",
+      "loss": "one exact oracle call plus polynomial work",
+      "error": "zero for exact oracle",
+      "direction": "right solver implies left solver"
+    },
+    {
+      "left": "DDH",
+      "right": "CDH",
+      "source": "CAT-BS",
+      "scope": "Same cyclic subgroup, valid elements",
+      "model": "classical deterministic wrapper",
+      "loss": "one exact oracle call plus polynomial work",
+      "error": "zero for exact oracle",
+      "direction": "right solver implies left solver"
+    },
+    {
+      "left": "CDH",
+      "right": "DLP",
+      "source": "CAT-BS",
+      "scope": "Same cyclic subgroup, valid elements",
+      "model": "classical deterministic wrapper",
+      "loss": "one exact oracle call plus polynomial work",
+      "error": "zero for exact oracle",
+      "direction": "right solver implies left solver"
+    },
+    {
+      "left": "ECDDH",
+      "right": "ECDH",
+      "source": "CAT-BS",
+      "scope": "Same cyclic subgroup, valid elements",
+      "model": "classical deterministic wrapper",
+      "loss": "one exact oracle call plus polynomial work",
+      "error": "zero for exact oracle",
+      "direction": "right solver implies left solver"
+    },
+    {
+      "left": "ECDH",
+      "right": "ECDLP",
+      "source": "CAT-BS",
+      "scope": "Same cyclic subgroup, valid elements",
+      "model": "classical deterministic wrapper",
+      "loss": "one exact oracle call plus polynomial work",
+      "error": "zero for exact oracle",
+      "direction": "right solver implies left solver"
+    }
+  ],
+  "schemes": {
+    "RSA": {
+      "id": "RSA",
+      "family": "integer",
+      "primitive": "encryption",
+      "source": "CAT-H",
+      "goals": [
+        "OWF"
+      ],
+      "factors": [
+        "RSA-INVERSION"
+      ],
+      "status": "MODEL"
+    },
+    "RSA-OAEP": {
+      "id": "RSA-OAEP",
+      "family": "integer",
+      "primitive": "encryption",
+      "source": "CAT-RFC8017",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "RSA-INVERSION"
+      ],
+      "status": "RFC",
+      "recorded": "2016-12-31"
+    },
+    "RSA-PSS": {
+      "id": "RSA-PSS",
+      "family": "integer",
+      "primitive": "signature",
+      "source": "CAT-RFC8017",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "RSA-INVERSION"
+      ],
+      "status": "RFC",
+      "recorded": "2016-12-31"
+    },
+    "DH": {
+      "id": "DH",
+      "family": "finite-field",
+      "primitive": "agreement",
+      "source": "CAT-BS",
+      "goals": [
+        "KEY-AGREEMENT"
+      ],
+      "factors": [
+        "CDH"
+      ],
+      "status": "MODEL"
+    },
+    "ECDH": {
+      "id": "ECDH",
+      "family": "elliptic",
+      "primitive": "agreement",
+      "source": "CAT-RFC7748",
+      "goals": [
+        "KEY-AGREEMENT"
+      ],
+      "factors": [
+        "ECDH"
+      ],
+      "status": "MODEL"
+    },
+    "X25519": {
+      "id": "X25519",
+      "family": "elliptic",
+      "primitive": "agreement",
+      "source": "CAT-RFC7748",
+      "goals": [
+        "KEY-AGREEMENT"
+      ],
+      "factors": [
+        "ECDH"
+      ],
+      "status": "RFC",
+      "recorded": "2016-12-31"
+    },
+    "ECDSA": {
+      "id": "ECDSA",
+      "family": "elliptic",
+      "primitive": "signature",
+      "source": "CAT-F186",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "ECDLP"
+      ],
+      "status": "FINAL",
+      "recorded": "2023-12-31"
+    },
+    "EdDSA": {
+      "id": "EdDSA",
+      "family": "elliptic",
+      "primitive": "signature",
+      "source": "CAT-F186",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "ECDLP"
+      ],
+      "status": "FINAL",
+      "recorded": "2023-12-31"
+    },
+    "BLS": {
+      "id": "BLS",
+      "family": "pairing",
+      "primitive": "signature",
+      "source": "CAT-BLS",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "CO-CDH"
+      ],
+      "status": "DRAFT",
+      "recorded": "2026-12-31"
+    },
+    "ML-KEM": {
+      "id": "ML-KEM",
+      "family": "lattice",
+      "primitive": "KEM",
+      "source": "CAT-F203",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "MLWE"
+      ],
+      "status": "FINAL",
+      "recorded": "2024-08-13"
+    },
+    "ML-DSA": {
+      "id": "ML-DSA",
+      "family": "lattice",
+      "primitive": "signature",
+      "source": "CAT-F204",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "MLWE",
+        "SelfTargetMSIS"
+      ],
+      "status": "FINAL",
+      "recorded": "2024-08-13"
+    },
+    "SLH-DSA": {
+      "id": "SLH-DSA",
+      "family": "hash",
+      "primitive": "signature",
+      "source": "CAT-F205",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "PRF",
+        "SECOND-PREIMAGE"
+      ],
+      "status": "FINAL",
+      "recorded": "2024-08-13"
+    },
+    "FN-DSA": {
+      "id": "FN-DSA",
+      "family": "lattice",
+      "primitive": "signature",
+      "source": "CAT-FD",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [],
+      "status": "DEVELOPMENT",
+      "recorded": "2025-12-31"
+    },
+    "Falcon": {
+      "id": "Falcon",
+      "family": "lattice",
+      "primitive": "signature",
+      "source": "CAT-R3",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "NTRU-SEARCH"
+      ],
+      "status": "SELECTED",
+      "recorded": "2022-12-31"
+    },
+    "Kyber": {
+      "id": "Kyber",
+      "family": "lattice",
+      "primitive": "KEM",
+      "source": "CAT-R3",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "MLWE"
+      ],
+      "status": "SELECTED",
+      "recorded": "2022-12-31"
+    },
+    "Dilithium": {
+      "id": "Dilithium",
+      "family": "lattice",
+      "primitive": "signature",
+      "source": "CAT-R3",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "MLWE"
+      ],
+      "status": "SELECTED",
+      "recorded": "2022-12-31"
+    },
+    "SPHINCS+": {
+      "id": "SPHINCS+",
+      "family": "hash",
+      "primitive": "signature",
+      "source": "CAT-R3",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "PRF"
+      ],
+      "status": "SELECTED",
+      "recorded": "2022-12-31"
+    },
+    "FrodoKEM": {
+      "id": "FrodoKEM",
+      "family": "lattice",
+      "primitive": "KEM",
+      "source": "CAT-R3",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "LWE"
+      ],
+      "status": "NOT_SELECTED",
+      "recorded": "2022-12-31"
+    },
+    "HQC": {
+      "id": "HQC",
+      "family": "code",
+      "primitive": "KEM",
+      "source": "CAT-R4",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "DECODING"
+      ],
+      "status": "SELECTED",
+      "recorded": "2025-03-11"
+    },
+    "Classic-McEliece": {
+      "id": "Classic-McEliece",
+      "family": "code",
+      "primitive": "KEM",
+      "source": "CAT-R4",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "DECODING"
+      ],
+      "status": "NOT_SELECTED",
+      "recorded": "2025-03-11"
+    },
+    "NTRU": {
+      "id": "NTRU",
+      "family": "lattice",
+      "primitive": "KEM",
+      "source": "CAT-R3",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "NTRU-SEARCH"
+      ],
+      "status": "NOT_SELECTED",
+      "recorded": "2022-12-31"
+    },
+    "Rainbow": {
+      "id": "Rainbow",
+      "family": "multivariate",
+      "primitive": "signature",
+      "source": "CAT-R3",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "MQ"
+      ],
+      "status": "HISTORICAL",
+      "recorded": "2022-12-31"
+    },
+    "SIKE": {
+      "id": "SIKE",
+      "family": "isogeny",
+      "primitive": "KEM",
+      "source": "CAT-R4",
+      "goals": [
+        "IND-CCA"
+      ],
+      "factors": [
+        "ISOGENY"
+      ],
+      "status": "BROKEN_HISTORICAL",
+      "recorded": "2025-03-11"
+    },
+    "XMSS": {
+      "id": "XMSS",
+      "family": "hash",
+      "primitive": "signature",
+      "source": "CAT-SP208",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "PRF",
+        "SECOND-PREIMAGE"
+      ],
+      "status": "RECOMMENDATION",
+      "recorded": "2020-12-31"
+    },
+    "LMS": {
+      "id": "LMS",
+      "family": "hash",
+      "primitive": "signature",
+      "source": "CAT-SP208",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "PRF",
+        "SECOND-PREIMAGE"
+      ],
+      "status": "RECOMMENDATION",
+      "recorded": "2020-12-31"
+    },
+    "AES": {
+      "id": "AES",
+      "family": "symmetric",
+      "primitive": "block-cipher",
+      "source": "CAT-SP57",
+      "goals": [
+        "PRP"
+      ],
+      "factors": [
+        "PRP"
+      ],
+      "status": "STANDARD_PROFILE",
+      "recorded": "2020-12-31"
+    },
+    "ChaCha20": {
+      "id": "ChaCha20",
+      "family": "symmetric",
+      "primitive": "stream-cipher",
+      "source": "CAT-RFC8439",
+      "goals": [
+        "IND-CPA"
+      ],
+      "factors": [
+        "PRF"
+      ],
+      "status": "RFC",
+      "recorded": "2018-12-31"
+    },
+    "ChaCha20-Poly1305": {
+      "id": "ChaCha20-Poly1305",
+      "family": "symmetric",
+      "primitive": "AEAD",
+      "source": "CAT-RFC8439",
+      "goals": [
+        "IND-CCA",
+        "INTEGRITY"
+      ],
+      "factors": [
+        "PRF"
+      ],
+      "status": "RFC",
+      "recorded": "2018-12-31"
+    },
+    "SHA-2": {
+      "id": "SHA-2",
+      "family": "hash",
+      "primitive": "hash",
+      "source": "CAT-HASH",
+      "goals": [
+        "PREIMAGE",
+        "SECOND-PREIMAGE",
+        "COLLISION"
+      ],
+      "factors": [],
+      "status": "STANDARD_PROFILE",
+      "recorded": "2015-12-31"
+    },
+    "SHA-3": {
+      "id": "SHA-3",
+      "family": "hash",
+      "primitive": "hash",
+      "source": "CAT-HASH",
+      "goals": [
+        "PREIMAGE",
+        "SECOND-PREIMAGE",
+        "COLLISION"
+      ],
+      "factors": [],
+      "status": "STANDARD_PROFILE",
+      "recorded": "2015-12-31"
+    },
+    "HMAC": {
+      "id": "HMAC",
+      "family": "symmetric",
+      "primitive": "MAC",
+      "source": "CAT-RFC5869",
+      "goals": [
+        "EUF-CMA"
+      ],
+      "factors": [
+        "PRF"
+      ],
+      "status": "RFC_PROFILE",
+      "recorded": "2010-12-31"
+    },
+    "HKDF": {
+      "id": "HKDF",
+      "family": "symmetric",
+      "primitive": "KDF",
+      "source": "CAT-RFC5869",
+      "goals": [
+        "PRF"
+      ],
+      "factors": [
+        "PRF"
+      ],
+      "status": "RFC",
+      "recorded": "2010-12-31"
+    },
+    "OTP": {
+      "id": "OTP",
+      "family": "information-theoretic",
+      "primitive": "encryption",
+      "source": "CAT-BS",
+      "goals": [
+        "SECRECY"
+      ],
+      "factors": [],
+      "status": "MODEL"
+    },
+    "QKD": {
+      "id": "QKD",
+      "family": "quantum",
+      "primitive": "distribution",
+      "source": "CAT-QKD1",
+      "goals": [
+        "KEY-AGREEMENT"
+      ],
+      "factors": [],
+      "status": "MODEL"
+    }
+  },
+  "parameters": {
+    "ML-KEM-512": {
+      "scheme": "ML-KEM",
+      "id": "ML-KEM-512",
+      "source": "CAT-F203",
+      "status": "FINAL",
+      "category": 1,
+      "k": 2,
+      "q": 3329,
+      "n": 256,
+      "public_bytes": 800,
+      "private_bytes": 1632,
+      "ciphertext_bytes": 768,
+      "shared_secret_bytes": 32
+    },
+    "ML-KEM-768": {
+      "scheme": "ML-KEM",
+      "id": "ML-KEM-768",
+      "source": "CAT-F203",
+      "status": "FINAL",
+      "category": 3,
+      "k": 3,
+      "q": 3329,
+      "n": 256,
+      "public_bytes": 1184,
+      "private_bytes": 2400,
+      "ciphertext_bytes": 1088,
+      "shared_secret_bytes": 32
+    },
+    "ML-KEM-1024": {
+      "scheme": "ML-KEM",
+      "id": "ML-KEM-1024",
+      "source": "CAT-F203",
+      "status": "FINAL",
+      "category": 5,
+      "k": 4,
+      "q": 3329,
+      "n": 256,
+      "public_bytes": 1568,
+      "private_bytes": 3168,
+      "ciphertext_bytes": 1568,
+      "shared_secret_bytes": 32
+    },
+    "ML-DSA-44": {
+      "scheme": "ML-DSA",
+      "id": "ML-DSA-44",
+      "source": "CAT-F204",
+      "status": "FINAL",
+      "category": 2,
+      "public_bytes": 1312,
+      "private_bytes": 2560,
+      "signature_bytes": 2420,
+      "q": 8380417
+    },
+    "ML-DSA-65": {
+      "scheme": "ML-DSA",
+      "id": "ML-DSA-65",
+      "source": "CAT-F204",
+      "status": "FINAL",
+      "category": 3,
+      "public_bytes": 1952,
+      "private_bytes": 4032,
+      "signature_bytes": 3309,
+      "q": 8380417
+    },
+    "ML-DSA-87": {
+      "scheme": "ML-DSA",
+      "id": "ML-DSA-87",
+      "source": "CAT-F204",
+      "status": "FINAL",
+      "category": 5,
+      "public_bytes": 2592,
+      "private_bytes": 4896,
+      "signature_bytes": 4627,
+      "q": 8380417
+    },
+    "SLH-DSA-SHA2-128s": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHA2-128s",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 1,
+      "public_bytes": 32,
+      "signature_bytes": 7856,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHA2-128f": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHA2-128f",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 1,
+      "public_bytes": 32,
+      "signature_bytes": 17088,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHA2-192s": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHA2-192s",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 3,
+      "public_bytes": 48,
+      "signature_bytes": 16224,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHA2-192f": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHA2-192f",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 3,
+      "public_bytes": 48,
+      "signature_bytes": 35664,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHA2-256s": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHA2-256s",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 5,
+      "public_bytes": 64,
+      "signature_bytes": 29792,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHA2-256f": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHA2-256f",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 5,
+      "public_bytes": 64,
+      "signature_bytes": 49856,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHAKE-128s": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHAKE-128s",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 1,
+      "public_bytes": 32,
+      "signature_bytes": 7856,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHAKE-128f": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHAKE-128f",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 1,
+      "public_bytes": 32,
+      "signature_bytes": 17088,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHAKE-192s": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHAKE-192s",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 3,
+      "public_bytes": 48,
+      "signature_bytes": 16224,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHAKE-192f": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHAKE-192f",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 3,
+      "public_bytes": 48,
+      "signature_bytes": 35664,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHAKE-256s": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHAKE-256s",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 5,
+      "public_bytes": 64,
+      "signature_bytes": 29792,
+      "max_signatures": "2^64"
+    },
+    "SLH-DSA-SHAKE-256f": {
+      "scheme": "SLH-DSA",
+      "id": "SLH-DSA-SHAKE-256f",
+      "source": "CAT-F205",
+      "status": "FINAL",
+      "category": 5,
+      "public_bytes": 64,
+      "signature_bytes": 49856,
+      "max_signatures": "2^64"
+    },
+    "RSA-2048": {
+      "scheme": "RSA",
+      "id": "RSA-2048",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "modulus_bits": 2048,
+      "strength_bits": 112
+    },
+    "RSA-3072": {
+      "scheme": "RSA",
+      "id": "RSA-3072",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "modulus_bits": 3072,
+      "strength_bits": 128
+    },
+    "RSA-4096": {
+      "scheme": "RSA",
+      "id": "RSA-4096",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "modulus_bits": 4096,
+      "strength_bits": null
+    },
+    "RSA-7680": {
+      "scheme": "RSA",
+      "id": "RSA-7680",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "modulus_bits": 7680,
+      "strength_bits": 192
+    },
+    "RSA-15360": {
+      "scheme": "RSA",
+      "id": "RSA-15360",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "modulus_bits": 15360,
+      "strength_bits": 256
+    },
+    "AES-128": {
+      "scheme": "AES",
+      "id": "AES-128",
+      "source": "CAT-SP57",
+      "status": "STANDARD_PROFILE",
+      "key_bits": 128,
+      "strength_bits": 128
+    },
+    "AES-192": {
+      "scheme": "AES",
+      "id": "AES-192",
+      "source": "CAT-SP57",
+      "status": "STANDARD_PROFILE",
+      "key_bits": 192,
+      "strength_bits": 192
+    },
+    "AES-256": {
+      "scheme": "AES",
+      "id": "AES-256",
+      "source": "CAT-SP57",
+      "status": "STANDARD_PROFILE",
+      "key_bits": 256,
+      "strength_bits": 256
+    },
+    "SHA-224": {
+      "scheme": "SHA-2",
+      "id": "SHA-224",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 224
+    },
+    "SHA3-224": {
+      "scheme": "SHA-3",
+      "id": "SHA3-224",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 224
+    },
+    "SHA-256": {
+      "scheme": "SHA-2",
+      "id": "SHA-256",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 256
+    },
+    "SHA3-256": {
+      "scheme": "SHA-3",
+      "id": "SHA3-256",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 256
+    },
+    "SHA-384": {
+      "scheme": "SHA-2",
+      "id": "SHA-384",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 384
+    },
+    "SHA3-384": {
+      "scheme": "SHA-3",
+      "id": "SHA3-384",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 384
+    },
+    "SHA-512": {
+      "scheme": "SHA-2",
+      "id": "SHA-512",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 512
+    },
+    "SHA3-512": {
+      "scheme": "SHA-3",
+      "id": "SHA3-512",
+      "source": "CAT-HASH",
+      "status": "STANDARD_PROFILE",
+      "output_bits": 512
+    },
+    "P-256": {
+      "scheme": "ECDH",
+      "id": "P-256",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "curve": "P-256",
+      "strength_bits": 128
+    },
+    "ECDSA-P-256": {
+      "scheme": "ECDSA",
+      "id": "ECDSA-P-256",
+      "source": "CAT-SP57",
+      "status": "FINAL",
+      "curve": "P-256",
+      "strength_bits": 128
+    },
+    "P-384": {
+      "scheme": "ECDH",
+      "id": "P-384",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "curve": "P-384",
+      "strength_bits": 192
+    },
+    "ECDSA-P-384": {
+      "scheme": "ECDSA",
+      "id": "ECDSA-P-384",
+      "source": "CAT-SP57",
+      "status": "FINAL",
+      "curve": "P-384",
+      "strength_bits": 192
+    },
+    "P-521": {
+      "scheme": "ECDH",
+      "id": "P-521",
+      "source": "CAT-SP57",
+      "status": "MODEL",
+      "curve": "P-521",
+      "strength_bits": 256
+    },
+    "ECDSA-P-521": {
+      "scheme": "ECDSA",
+      "id": "ECDSA-P-521",
+      "source": "CAT-SP57",
+      "status": "FINAL",
+      "curve": "P-521",
+      "strength_bits": 256
+    },
+    "FrodoKEM-640": {
+      "scheme": "FrodoKEM",
+      "id": "FrodoKEM-640",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "category": 1,
+      "public_bytes": 9616,
+      "private_bytes": 19888,
+      "ciphertext_bytes": 9720
+    },
+    "FrodoKEM-976": {
+      "scheme": "FrodoKEM",
+      "id": "FrodoKEM-976",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "category": 3,
+      "public_bytes": 15632,
+      "private_bytes": 31296,
+      "ciphertext_bytes": 15744
+    },
+    "FrodoKEM-1344": {
+      "scheme": "FrodoKEM",
+      "id": "FrodoKEM-1344",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "category": 5,
+      "public_bytes": 21520,
+      "private_bytes": 43088,
+      "ciphertext_bytes": 21632
+    },
+    "Kyber768": {
+      "id": "Kyber768",
+      "scheme": "Kyber",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 3,
+      "public_bytes": 1184,
+      "private_bytes": 2400,
+      "ciphertext_bytes": 1088
+    },
+    "X25519": {
+      "scheme": "X25519",
+      "id": "X25519",
+      "source": "CAT-RFC7748",
+      "status": "RFC",
+      "curve": "Curve25519"
+    },
+    "ChaCha20": {
+      "scheme": "ChaCha20",
+      "id": "ChaCha20",
+      "source": "CAT-RFC8439",
+      "status": "RFC",
+      "key_bits": 256
+    },
+    "Kyber512": {
+      "id": "Kyber512",
+      "scheme": "Kyber",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 1,
+      "public_bytes": 800,
+      "private_bytes": 1632,
+      "ciphertext_bytes": 768
+    },
+    "Kyber1024": {
+      "id": "Kyber1024",
+      "scheme": "Kyber",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 5,
+      "public_bytes": 1568,
+      "private_bytes": 3168,
+      "ciphertext_bytes": 1568
+    },
+    "NTRU-HPS2048677": {
+      "id": "NTRU-HPS2048677",
+      "scheme": "NTRU",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "round": 3,
+      "category": 1,
+      "public_bytes": 930,
+      "private_bytes": 1234,
+      "ciphertext_bytes": 930
+    },
+    "NTRU-HRSS701": {
+      "id": "NTRU-HRSS701",
+      "scheme": "NTRU",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "round": 3,
+      "category": 1,
+      "public_bytes": 1138,
+      "private_bytes": 1450,
+      "ciphertext_bytes": 1138
+    },
+    "NTRU-HPS4096821": {
+      "id": "NTRU-HPS4096821",
+      "scheme": "NTRU",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "round": 3,
+      "category": 3,
+      "public_bytes": 1230,
+      "private_bytes": 1590,
+      "ciphertext_bytes": 1230
+    },
+    "NTRU-HPS40961229": {
+      "id": "NTRU-HPS40961229",
+      "scheme": "NTRU",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "round": 3,
+      "category": 5,
+      "public_bytes": 1842,
+      "private_bytes": 2366,
+      "ciphertext_bytes": 1842
+    },
+    "NTRU-HRSS1373": {
+      "id": "NTRU-HRSS1373",
+      "scheme": "NTRU",
+      "source": "CAT-R3",
+      "status": "NOT_SELECTED",
+      "round": 3,
+      "category": 5,
+      "public_bytes": 2401,
+      "private_bytes": 2983,
+      "ciphertext_bytes": 2401
+    },
+    "HQC-128": {
+      "id": "HQC-128",
+      "scheme": "HQC",
+      "source": "CAT-R4",
+      "status": "SELECTED",
+      "round": 4,
+      "category": 1,
+      "public_bytes": 2249,
+      "private_bytes": 40,
+      "ciphertext_bytes": 4497
+    },
+    "HQC-192": {
+      "id": "HQC-192",
+      "scheme": "HQC",
+      "source": "CAT-R4",
+      "status": "SELECTED",
+      "round": 4,
+      "category": 3,
+      "public_bytes": 4522,
+      "private_bytes": 40,
+      "ciphertext_bytes": 9042
+    },
+    "HQC-256": {
+      "id": "HQC-256",
+      "scheme": "HQC",
+      "source": "CAT-R4",
+      "status": "SELECTED",
+      "round": 4,
+      "category": 5,
+      "public_bytes": 7245,
+      "private_bytes": 40,
+      "ciphertext_bytes": 14485
+    },
+    "Classic-McEliece348864": {
+      "id": "Classic-McEliece348864",
+      "scheme": "Classic-McEliece",
+      "source": "CAT-R4",
+      "status": "NOT_SELECTED",
+      "round": 4,
+      "category": 1,
+      "public_bytes": 261120,
+      "private_bytes": 6492,
+      "ciphertext_bytes": 96
+    },
+    "Classic-McEliece460896": {
+      "id": "Classic-McEliece460896",
+      "scheme": "Classic-McEliece",
+      "source": "CAT-R4",
+      "status": "NOT_SELECTED",
+      "round": 4,
+      "category": 3,
+      "public_bytes": 524160,
+      "private_bytes": 13608,
+      "ciphertext_bytes": 156
+    },
+    "Classic-McEliece6688128": {
+      "id": "Classic-McEliece6688128",
+      "scheme": "Classic-McEliece",
+      "source": "CAT-R4",
+      "status": "NOT_SELECTED",
+      "round": 4,
+      "category": 5,
+      "public_bytes": 1044992,
+      "private_bytes": 13932,
+      "ciphertext_bytes": 208
+    },
+    "Classic-McEliece6960119": {
+      "id": "Classic-McEliece6960119",
+      "scheme": "Classic-McEliece",
+      "source": "CAT-R4",
+      "status": "NOT_SELECTED",
+      "round": 4,
+      "category": 5,
+      "public_bytes": 1047319,
+      "private_bytes": 13948,
+      "ciphertext_bytes": 194
+    },
+    "Classic-McEliece8192128": {
+      "id": "Classic-McEliece8192128",
+      "scheme": "Classic-McEliece",
+      "source": "CAT-R4",
+      "status": "NOT_SELECTED",
+      "round": 4,
+      "category": 5,
+      "public_bytes": 1357824,
+      "private_bytes": 14120,
+      "ciphertext_bytes": 208
+    },
+    "Falcon-512": {
+      "id": "Falcon-512",
+      "scheme": "Falcon",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 1,
+      "public_bytes": 897,
+      "private_bytes": 7553,
+      "signature_bytes": 666
+    },
+    "Falcon-1024": {
+      "id": "Falcon-1024",
+      "scheme": "Falcon",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 5,
+      "public_bytes": 1793,
+      "private_bytes": 13953,
+      "signature_bytes": 1280
+    },
+    "Dilithium2": {
+      "id": "Dilithium2",
+      "scheme": "Dilithium",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 2,
+      "public_bytes": 1312,
+      "private_bytes": 2528,
+      "signature_bytes": 2420
+    },
+    "Dilithium3": {
+      "id": "Dilithium3",
+      "scheme": "Dilithium",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 3,
+      "public_bytes": 1952,
+      "private_bytes": 4000,
+      "signature_bytes": 3293
+    },
+    "Dilithium5": {
+      "id": "Dilithium5",
+      "scheme": "Dilithium",
+      "source": "CAT-R3",
+      "status": "SELECTED",
+      "round": 3,
+      "category": 5,
+      "public_bytes": 2592,
+      "private_bytes": 4864,
+      "signature_bytes": 4595
+    },
+    "SIKEp434": {
+      "id": "SIKEp434",
+      "scheme": "SIKE",
+      "source": "CAT-R3",
+      "status": "BROKEN_HISTORICAL",
+      "status_source": "CAT-R4",
+      "round": 3,
+      "public_bytes": 330,
+      "private_bytes": 374,
+      "ciphertext_bytes": 346
+    },
+    "SIKEp503": {
+      "id": "SIKEp503",
+      "scheme": "SIKE",
+      "source": "CAT-R3",
+      "status": "BROKEN_HISTORICAL",
+      "status_source": "CAT-R4",
+      "round": 3,
+      "public_bytes": 378,
+      "private_bytes": 434,
+      "ciphertext_bytes": 402
+    },
+    "SIKEp610": {
+      "id": "SIKEp610",
+      "scheme": "SIKE",
+      "source": "CAT-R3",
+      "status": "BROKEN_HISTORICAL",
+      "status_source": "CAT-R4",
+      "round": 3,
+      "public_bytes": 462,
+      "private_bytes": 524,
+      "ciphertext_bytes": 486
+    },
+    "SIKEp751": {
+      "id": "SIKEp751",
+      "scheme": "SIKE",
+      "source": "CAT-R3",
+      "status": "BROKEN_HISTORICAL",
+      "status_source": "CAT-R4",
+      "round": 3,
+      "public_bytes": 564,
+      "private_bytes": 644,
+      "ciphertext_bytes": 596
+    },
+    "RSA-1024": {
+      "id": "RSA-1024",
+      "scheme": "RSA",
+      "source": "CAT-SP57",
+      "status": "HISTORICAL",
+      "modulus_bits": 1024,
+      "strength_upper_bound_bits": 80
+    },
+    "XMSS-SHA2_10_256": {
+      "id": "XMSS-SHA2_10_256",
+      "scheme": "XMSS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 10,
+      "hash_bytes": 32
+    },
+    "XMSS-SHA2_16_256": {
+      "id": "XMSS-SHA2_16_256",
+      "scheme": "XMSS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 16,
+      "hash_bytes": 32
+    },
+    "XMSS-SHA2_20_256": {
+      "id": "XMSS-SHA2_20_256",
+      "scheme": "XMSS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 20,
+      "hash_bytes": 32
+    },
+    "LMS_SHA256_M32_H5": {
+      "id": "LMS_SHA256_M32_H5",
+      "scheme": "LMS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 5,
+      "hash_bytes": 32
+    },
+    "LMS_SHA256_M32_H10": {
+      "id": "LMS_SHA256_M32_H10",
+      "scheme": "LMS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 10,
+      "hash_bytes": 32
+    },
+    "LMS_SHA256_M32_H15": {
+      "id": "LMS_SHA256_M32_H15",
+      "scheme": "LMS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 15,
+      "hash_bytes": 32
+    },
+    "LMS_SHA256_M32_H20": {
+      "id": "LMS_SHA256_M32_H20",
+      "scheme": "LMS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 20,
+      "hash_bytes": 32
+    },
+    "LMS_SHA256_M32_H25": {
+      "id": "LMS_SHA256_M32_H25",
+      "scheme": "LMS",
+      "source": "CAT-SP208",
+      "status": "RECOMMENDATION",
+      "tree_height": 25,
+      "hash_bytes": 32
+    }
+  },
+  "properties": {
+    "IND-CPA": {
+      "id": "IND-CPA",
+      "definition": "Indistinguishability under chosen plaintext access",
+      "source": "CAT-BS"
+    },
+    "IND-CCA": {
+      "id": "IND-CCA",
+      "definition": "Indistinguishability under restricted adaptive decryption or decapsulation access",
+      "source": "CAT-BS"
+    },
+    "EUF-CMA": {
+      "id": "EUF-CMA",
+      "definition": "Prevent a valid signature or tag on a new message after chosen message queries",
+      "source": "CAT-BS"
+    },
+    "KEY-AGREEMENT": {
+      "id": "KEY-AGREEMENT",
+      "definition": "Establish shared key material subject to protocol authentication",
+      "source": "CAT-BS"
+    },
+    "KEY-RECOVERY": {
+      "id": "KEY-RECOVERY",
+      "definition": "Recover the secret key for a particular instance",
+      "source": "CAT-BS"
+    },
+    "PRF": {
+      "id": "PRF",
+      "definition": "Distinguish keyed outputs from an independent random function",
+      "source": "CAT-BS"
+    },
+    "PRP": {
+      "id": "PRP",
+      "definition": "Distinguish a keyed permutation from an independent random permutation",
+      "source": "CAT-BS"
+    },
+    "PREIMAGE": {
+      "id": "PREIMAGE",
+      "definition": "Resistance to finding an input to a given output",
+      "source": "CAT-BS"
+    },
+    "SECOND-PREIMAGE": {
+      "id": "SECOND-PREIMAGE",
+      "definition": "Resistance to matching a fixed input with a distinct input",
+      "source": "CAT-BS"
+    },
+    "COLLISION": {
+      "id": "COLLISION",
+      "definition": "Resistance to finding any colliding pair",
+      "source": "CAT-BS"
+    },
+    "OWF": {
+      "id": "OWF",
+      "definition": "Resistance to inversion on sampled inputs",
+      "source": "CAT-BS"
+    },
+    "INTEGRITY": {
+      "id": "INTEGRITY",
+      "definition": "Reject unauthorized changes under the specified verification policy",
+      "source": "CAT-BS"
+    },
+    "SECRECY": {
+      "id": "SECRECY",
+      "definition": "Ciphertext gives no information about the message under ideal conditions",
+      "source": "CAT-BS"
+    }
+  },
+  "attacks": {
+    "Shor": {
+      "id": "Shor",
+      "execution": "quantum",
+      "targets": [
+        "FACTORING",
+        "DLP",
+        "ECDLP"
+      ],
+      "prerequisites": [
+        "Suitable group or integer, reliable quantum circuits",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-SH",
+        "CAT-EC"
+      ],
+      "maturity": {
+        "theory": "ASYMPTOTIC",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "Grover": {
+      "id": "Grover",
+      "execution": "quantum",
+      "targets": [
+        "PREIMAGE",
+        "KEY-RECOVERY"
+      ],
+      "prerequisites": [
+        "Coherent predicate and unstructured search space",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-GR"
+      ],
+      "maturity": {
+        "theory": "ASYMPTOTIC",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "GNFS": {
+      "id": "GNFS",
+      "execution": "classical",
+      "targets": [
+        "FACTORING"
+      ],
+      "prerequisites": [
+        "General composite integer",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-H"
+      ],
+      "maturity": {
+        "theory": "DESCRIPTIVE",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "Pollard-rho": {
+      "id": "Pollard-rho",
+      "execution": "classical",
+      "targets": [
+        "DLP",
+        "ECDLP"
+      ],
+      "prerequisites": [
+        "Specified cyclic group",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-H"
+      ],
+      "maturity": {
+        "theory": "DESCRIPTIVE",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "BKZ": {
+      "id": "BKZ",
+      "execution": "classical",
+      "targets": [
+        "SVP"
+      ],
+      "prerequisites": [
+        "Lattice basis and block size",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-R3"
+      ],
+      "maturity": {
+        "theory": "DESCRIPTIVE",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "Sieving": {
+      "id": "Sieving",
+      "execution": "classical",
+      "targets": [
+        "SVP"
+      ],
+      "prerequisites": [
+        "Dimension and memory model",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-SV"
+      ],
+      "maturity": {
+        "theory": "DESCRIPTIVE",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "Enumeration": {
+      "id": "Enumeration",
+      "execution": "classical",
+      "targets": [
+        "SVP"
+      ],
+      "prerequisites": [
+        "Basis quality and search radius",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-SV"
+      ],
+      "maturity": {
+        "theory": "DESCRIPTIVE",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "ISD": {
+      "id": "ISD",
+      "execution": "classical",
+      "targets": [
+        "DECODING"
+      ],
+      "prerequisites": [
+        "Code rate and weight model",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-D"
+      ],
+      "maturity": {
+        "theory": "DESCRIPTIVE",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    },
+    "Quantum-SVP": {
+      "id": "Quantum-SVP",
+      "execution": "hybrid",
+      "targets": [
+        "SVP"
+      ],
+      "prerequisites": [
+        "Classical reduction and quantum search oracle",
+        "Separate resource and budget assessment"
+      ],
+      "sources": [
+        "CAT-SV"
+      ],
+      "maturity": {
+        "theory": "DESCRIPTIVE",
+        "demo": "UNKNOWN",
+        "concrete_cost": "UNKNOWN",
+        "practical": "UNKNOWN",
+        "scalable": "UNKNOWN"
+      }
+    }
+  },
+  "aliases": {
+    "Classic McEliece": "Classic-McEliece",
+    "SHA256": "SHA-256",
+    "AES128": "AES-128",
+    "AES256": "AES-256",
+    "RSA2048": "RSA-2048",
+    "secp256r1": "P-256",
+    "CRYSTALS-Kyber": "Kyber",
+    "CRYSTALS-Dilithium": "Dilithium"
+  },
+  "conditions": {
+    "OTP": {
+      "conditions": [
+        "Uniform independent secret key as long as the message",
+        "Single use",
+        "Protected endpoints"
+      ],
+      "excluded": [
+        "Integrity",
+        "Endpoint compromise"
+      ],
+      "source": "CAT-BS"
+    },
+    "QKD": {
+      "conditions": [
+        "Authenticated classical channel",
+        "Device model matches security analysis",
+        "Protocol-specific proof"
+      ],
+      "excluded": [
+        "Endpoint compromise",
+        "Automatic authentication"
+      ],
+      "sources": [
+        "CAT-QKD1",
+        "CAT-QKD2"
+      ]
+    }
+  },
+  "events": {
+    "algorithm": "Changed mathematical capability",
+    "resource": "Changed hardware or resource budget",
+    "implementation": "Specific implementation assumption failed",
+    "operational": "Local compromise or loss of control"
+  }
+}

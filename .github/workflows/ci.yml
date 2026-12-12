@@ -1,0 +1,58 @@
+name: R CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: R ${{ matrix.r }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        r: ["oldrel-1", "release", "devel"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
+        with:
+          r-version: ${{ matrix.r }}
+          use-public-rspm: true
+      - uses: r-lib/actions/setup-r-dependencies@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
+        with:
+          packages: deps::.
+          dependencies: '"hard"'
+          install-pandoc: false
+          install-quarto: false
+      - name: Install PDF manual dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-plain-generic qpdf tidy
+      - name: Check source package, examples, tests and manual
+        run: |
+          R CMD build .
+          R CMD check --as-cran cryptotaxonomy_*.tar.gz
+          log=cryptotaxonomy.Rcheck/00check.log
+          grep -q '^\* DONE' "$log"
+          if grep -Eq '^Status: .*([0-9]+ ERROR|[0-9]+ WARNING)' "$log"; then exit 1; fi
+          for script in tests/*.R; do
+            test -s "cryptotaxonomy.Rcheck/tests/$(basename "$script")out"
+          done
+      - name: Show check failures
+        if: failure()
+        run: |
+          for log in cryptotaxonomy.Rcheck/{00check.log,00install.out,tests/*.Rout.fail}; do
+            if [[ -f "$log" ]]; then tail -100 "$log"; fi
+          done

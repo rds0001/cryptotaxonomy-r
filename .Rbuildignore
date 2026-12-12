@@ -1,0 +1,7 @@
+^README[.]md$
+^cran-comments[.]md$
+^\.gitignore$
+^\.github$
+^CITATION[.]cff$
+^llms[.]txt$
+^\.gitattributes$
