@@ -14,7 +14,28 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  source:
+    name: Build CRAN source with R release
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
+        with:
+          r-version: release
+      - run: |
+          R CMD build .
+          sha256sum cryptotaxonomy_*.tar.gz
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: r-source
+          path: cryptotaxonomy_*.tar.gz
+          if-no-files-found: error
+
   test:
+    needs: source
     name: R ${{ matrix.r }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -40,9 +61,12 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-plain-generic qpdf tidy
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: r-source
       - name: Check source package, examples, tests and manual
         run: |
-          R CMD build .
+          sha256sum cryptotaxonomy_*.tar.gz
           R CMD check --as-cran cryptotaxonomy_*.tar.gz
           log=cryptotaxonomy.Rcheck/00check.log
           grep -q '^\* DONE' "$log"
@@ -67,6 +91,7 @@ jobs:
           if-no-files-found: error
 
   windows:
+    needs: source
     name: Windows R release
     runs-on: windows-latest
     timeout-minutes: 30
@@ -83,10 +108,13 @@ jobs:
           dependencies: '"hard"'
           install-pandoc: false
           install-quarto: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: r-source
       - name: Check examples and tests on Windows
         shell: bash
         run: |
-          R CMD build .
+          sha256sum cryptotaxonomy_*.tar.gz
           R CMD check --as-cran --no-manual cryptotaxonomy_*.tar.gz
           log=cryptotaxonomy.Rcheck/00check.log
           grep -q '^\* DONE' "$log"
