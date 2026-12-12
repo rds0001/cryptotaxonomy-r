@@ -61,7 +61,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Closure and proof records, assertion state, conditions or lists of missing premises.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Validation returns TRUE on success and signals invalid input.
 }
 \examples{
 query_assertion_state(infer("eq:P:BQP"), "eq:P:BPP")

@@ -50,7 +50,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Edge lists, flat matrix rows or glossary text.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error. File exports return the path invisibly.
 }
 \examples{
 get_glossary("CBOM")

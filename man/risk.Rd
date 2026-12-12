@@ -30,7 +30,7 @@ reverse_portfolio_stress(assets, events, target, max_size = 4, limit = 10000)
 \item{before}{Portfolio before the change.}
 \item{after}{Portfolio after the change.}
 \item{events}{Explicit event or factor labels.}
-\item{target}{Target identifier or signed literal.}
+\item{target}{Minimum affected fraction, greater than zero and at most one.}
 \item{max_size}{Maximum subset size.}
 \item{limit}{Maximum number of subsets to visit.}
 }
@@ -50,7 +50,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Conditional status, factor exposures, concentration or exposure by asset.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Validation returns TRUE on success and signals invalid input.
 }
 \examples{
 factor_exposure(list(list(id = "a", factors = c("A","B"))))

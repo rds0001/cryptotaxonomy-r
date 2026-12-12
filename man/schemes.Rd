@@ -60,7 +60,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Scheme records, parameters, status labels or conditional assumptions.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error.
 }
 \examples{
 get_parameter_set("ML-KEM-768")

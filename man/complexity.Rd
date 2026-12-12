@@ -49,7 +49,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Class records, relation states or runtime comparisons with explicit size assumptions.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error.
 }
 \examples{
 class_relation("NP", "BQP")

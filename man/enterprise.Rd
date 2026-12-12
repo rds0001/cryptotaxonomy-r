@@ -35,7 +35,7 @@ make_synthetic_inventory()
 \item{x}{Required confidentiality duration.}
 \item{y}{Migration duration in the same unit.}
 \item{z}{Assumed capability horizon in the same unit.}
-\item{signature}{Logical signature compromise event.}
+\item{signature}{Required signature verification lifetime in the chosen time unit.}
 \item{anchor}{Logical trust anchor event or verification horizon as applicable.}
 \item{weights}{Named policy weights.}
 \item{dependencies}{Named list of prerequisite IDs by change.}
@@ -59,7 +59,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Conditional status, exposure records, rankings, ordered waves or a governance report.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error.
 }
 \examples{
 assess_mosca(10, 3, 13)

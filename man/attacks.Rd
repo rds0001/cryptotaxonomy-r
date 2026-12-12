@@ -27,7 +27,7 @@ query_grover_scope(bits)
 }
 \arguments{
 \item{execution}{Execution platform label.}
-\item{model}{Task model filter or resource model record with dimensions and source.}
+\item{model}{Attack model identifier, for example Shor.}
 \item{discovery}{Discovery provenance, for example human.}
 \item{target}{Target identifier or signed literal.}
 \item{bits}{Bit length of the ideal search domain.}
@@ -49,7 +49,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Descriptive records or scope labels. No operation is performed.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error.
 }
 \examples{
 query_grover_scope(128)

@@ -47,7 +47,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Problem records, scoped assumptions or directed relations.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error.
 }
 \examples{
 get_problem_variant("SVP")

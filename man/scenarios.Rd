@@ -60,7 +60,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Overlay, evaluated result, differences, selected facts or bounded minimal event sets.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error.
 }
 \examples{
 list_affected_schemes(evaluate_scenario(create_scenario("practical:ECDLP:P-256")))

@@ -8,7 +8,7 @@
 \alias{package_diagnostics}
 \title{Offline reference workflows and integrity}
 \description{
-Offline functions for offline reference workflows and integrity. Inputs use exact identifiers from the installed snapshot.
+Run reference analyses and verify the installed data files. Inputs use exact identifiers from the installed snapshot.
 }
 \usage{
 list_capabilities()
@@ -42,7 +42,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Capability records, diagnostics, recipe value with fingerprint, logical check result or report text.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Validation returns TRUE on success and signals invalid input.
 }
 \examples{
 run_reference_recipe("E14")

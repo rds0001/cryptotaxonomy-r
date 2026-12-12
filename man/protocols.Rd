@@ -51,7 +51,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Role records and conditional consequence labels.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Invalid inputs signal an error.
 }
 \examples{
 assess_tls("TLS1.3", "signature", TRUE)

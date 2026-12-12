@@ -35,7 +35,7 @@ import_estimator_result(path)
 \item{budget}{Named available quantities in matching units.}
 \item{guards}{Required logical conditions.}
 \item{success}{Success probability assumption.}
-\item{target}{Target identifier or signed literal.}
+\item{target}{Required success probability for a budget check or destination unit for a conversion.}
 \item{value}{Quantity to convert.}
 \item{source}{Source unit.}
 \item{bits}{Bit length of the ideal search domain.}
@@ -60,7 +60,7 @@ Unknown information remains explicit. Conditional results apply only within the 
 }
 \value{
 Named resource vectors, a comparable quantity or a feasibility or comparison label.
-Validation returns TRUE on success and signals invalid input. File exports return the path invisibly.
+Validation returns TRUE on success and signals invalid input.
 }
 \examples{
 check_budget(list(bytes = c(9,11)), list(bytes = 10))

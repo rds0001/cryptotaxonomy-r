@@ -4,11 +4,18 @@ Title: Cryptographic Taxonomy and Post-Quantum Risk Scenarios
 Version: 0.1.0
 Authors@R: c(person("RiskDataScience GmbH", role = c("aut", "cph")),
     person("Dr. Dimitrios", "Geromichalos", role = "cre", email = "riskdatascience@web.de"))
-Description: Explore computational complexity, cryptographic assumptions and
-    parameter-specific security properties with traceable conditional rules.
-    Compare post-quantum scenarios, inspect local CycloneDX cryptography bills
-    of materials (CBOM), measure concentration and plan migration using
-    explicit time horizons. Runs offline with synthetic or local inventories.
+Description: Trace relationships between computational problems, cryptographic
+    algorithms and parameter sets. Evaluate hypothetical changes in assumptions
+    with explicit inference rules and inspect the evidence for each conclusion.
+    Examples distinguish the asymptotic results of Shor (1997)
+    <doi:10.1137/S0097539795293172> from practical resource requirements
+    and use key encapsulation parameters from the National Institute of
+    Standards and Technology (2024) <doi:10.6028/NIST.FIPS.203>.
+    Import a subset of 'CycloneDX' 1.6 cryptography bills of materials,
+    measure overlapping portfolio exposures and compare migration plans.
+    All analyses run offline on local or synthetic data.
+URL: https://github.com/rds0001/cryptotaxonomy-r
+BugReports: https://github.com/rds0001/cryptotaxonomy-r/issues
 License: GPL (>= 3)
 Copyright: 2026 RiskDataScience GmbH
 Encoding: UTF-8
